@@ -23,7 +23,7 @@
     {{ with .GetTerms "tags" }}
         <div class="flex flex-wrap gap-2 mt-8 pt-6 border-t border-base-300">
             {{ range . }}
-                <a class="badge badge-outline badge-primary" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+                <a class="badge badge-outline badge-primary" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
             {{ end }}
         </div>
     {{ end }}

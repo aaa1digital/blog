@@ -41,7 +41,7 @@
         {{ with .GetTerms "tags" }}
             <span>&middot;</span>
             {{ range . }}
-                <a class="badge badge-outline badge-primary badge-sm" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+                <a class="badge badge-outline badge-primary badge-sm" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
             {{ end }}
         {{ end }}
     </div>

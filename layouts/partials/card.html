@@ -14,7 +14,7 @@
         {{ with .GetTerms "tags" }}
             {{ with index . 0 }}
                 <span>&middot;</span>
-                <a class="text-primary" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+                <a class="text-primary" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
             {{ end }}
         {{ end }}
     </div>
