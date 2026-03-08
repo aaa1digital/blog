@@ -1,0 +1,30 @@
+{{ define "main" }}
+
+{{ if .Data.Singular }}
+<header class="mb-8">
+    <h1 class="text-3xl font-bold mb-2">{{ .Title }}</h1>
+    {{ with .Content }}
+        <div class="text-base-content/60">{{ . }}</div>
+    {{ end }}
+</header>
+{{ end }}
+
+{{ $pages := .Pages }}
+{{ if .IsHome }}
+  {{ $pages = where .Site.RegularPages "Type" "post" }}
+{{ end }}
+{{ range (.Paginate $pages).Pages }}
+<article class="py-3 flex flex-wrap items-baseline gap-x-3">
+    <a class="text-lg font-semibold text-base-content hover:text-primary" href="{{ .Permalink }}">{{ .Title }}</a>
+    <span class="text-sm text-base-content/50">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ with .ReadingTime }}
+            &middot; {{ . }} min read
+        {{ end }}
+    </span>
+</article>
+{{ end }}
+
+{{ partial "pagination.html" . }}
+
+{{ end }}

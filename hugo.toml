@@ -1,0 +1,128 @@
+baseURL = 'https://enumerator.dev/'
+languageCode = 'en-us'
+title = 'enumerator.dev'
+paginate = 10
+rssLimit = 25
+enableRobotsTXT = true
+pluralizeListTitles = false
+
+[params]
+description = 'A dev blog by Cassia'
+
+[params.plausible]
+enable = true
+domain = 'enumerator.dev'
+gitstar = false
+
+[permalinks]
+[permalinks.page]
+post = '/:slug/'
+
+[taxonomies]
+category = 'categories'
+
+[markup]
+[markup.highlight]
+codeFences = true
+noClasses = false
+lineNos = false
+lineNumbersInTable = true
+guessSyntax = true
+tabWidth = 4
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true
+
+[mediaTypes]
+[mediaTypes."application/json"]
+suffixes = ["json"]
+
+[outputFormats]
+[outputFormats.RSS]
+baseName = "feed"
+[outputFormats.JSON]
+baseName = "feed"
+[outputFormats.ArchiveJSON]
+mediaType = "application/json"
+path = "archive"
+baseName = "index"
+isPlainText = true
+notAlternative = true
+[outputFormats.PhotosJSON]
+mediaType = "application/json"
+path = "photos"
+baseName = "index"
+isPlainText = true
+notAlternative = true
+[outputFormats.PodcastXML]
+mediaType = "application/rss+xml"
+baseName = "podcast"
+isPlainText = true
+notAlternative = true
+[outputFormats.PodcastJSON]
+mediaType = "application/json"
+baseName = "podcast"
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = [
+  'HTML',
+  'RSS',
+  'JSON',
+  'ArchiveJSON',
+  'PhotosJSON',
+  'PodcastXML',
+  'PodcastJSON',
+]
+page = ['HTML']
+section = ['HTML']
+taxonomy = ['HTML', 'RSS', 'JSON']
+term = ['HTML', 'RSS', 'JSON']
+
+[menus]
+[[menus.main]]
+name = 'About'
+url = '/about/'
+weight = 10
+[[menus.main]]
+name = 'Subscribe'
+url = '/subscribe/'
+weight = 20
+
+[build]
+[build.buildStats]
+enable = true
+[[build.cachebusters]]
+source = 'assets/notwatching/hugo_stats\.json'
+target = 'css'
+[[build.cachebusters]]
+source = '(postcss|tailwind)\.config\.js'
+target = 'css'
+
+[module]
+[[module.mounts]]
+source = 'assets'
+target = 'assets'
+[[module.mounts]]
+source = 'layouts'
+target = 'layouts'
+[[module.mounts]]
+source = 'static'
+target = 'static'
+[[module.mounts]]
+source = 'archetypes'
+target = 'archetypes'
+[[module.mounts]]
+source = 'content'
+target = 'content'
+[[module.mounts]]
+source = 'data'
+target = 'data'
+[[module.mounts]]
+source = 'i18n'
+target = 'i18n'
+[[module.mounts]]
+disableWatch = true
+source = 'hugo_stats.json'
+target = 'assets/notwatching/hugo_stats.json'
