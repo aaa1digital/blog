@@ -54,7 +54,7 @@ As mentioned above, the editing interface is [marksmith](https://github.com/avo-
 
 ## Mermaid Diagrams
 
-You can add a code block with `mermaid` as the language, which will render a mermaid diagram on the page in place of the code block. Have a look at [How Rack::Timeout Keeps Your App Alive](https://enumerator.dev/how-rack-timeout-keeps-your-app-alive) for an example.
+You can add a code block with `mermaid` as the language, which will render a mermaid diagram on the page in place of the code block. Have a look at [How Rack::Timeout Keeps Your App Alive](/how-rack-timeout-keeps-your-app-alive) for an example.
 
 ## Auto-saving Posts
 
@@ -132,7 +132,7 @@ RSS and the [indie web](https://indieweb.org/) are having a comeback. I've been 
 
 My pet peeve with "follow me on RSS" links is that most of the time, you end up downloading a file when you click on the link. That's not helpful.
 
-I drew inspiration from [Subscribe Openly](https://subscribeopenly.net/) and created a helpful "Subscribe" page with clipboard helpers to copy the feed of your choice easily. Check it out: [enumerator.dev/subscribe](https://enumerator.dev/subscribe).
+I drew inspiration from [Subscribe Openly](https://subscribeopenly.net/) and created a helpful "Subscribe" page with clipboard helpers to copy the feed of your choice easily. Check it out: [enumerator.dev/subscribe](/subscribe).
 
 ## API and CLI
 

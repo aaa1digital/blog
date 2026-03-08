@@ -1,6 +1,5 @@
 ---
 title: Problems that Matter
-featured: true
 slug: problems-that-matter
 summary: Problems that matter are problems business leaders care about. Learn
   what your business leaders care about and look at your work through their eyes.

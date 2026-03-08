@@ -10,7 +10,7 @@ tags:
 
 ![Photo by <a href="https://unsplash.com/@lucaskphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">[Lucas Kepner](https://unsplash.com/@lucaskphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)</a> on <a href="https://unsplash.com/photos/black-and-red-usb-flash-drive-beside-silver-and-black-click-pen-Yn8D5B8C-eY?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">[Unsplash](https://unsplash.com/photos/black-and-red-usb-flash-drive-beside-silver-and-black-click-pen-Yn8D5B8C-eY?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)</a>](/images/planning-building-reviewing-why-the-jj-workflow-works-better-than-git.jpg)
 
-After a week of experimenting with using [git](https://enumerator.dev/use-git-to-plan-and-build-with-claude) and [jj](https://enumerator.dev/use-jujutsu-to-plan-and-build-with-claude) to plan and build, I've landed on `jj` as the winner.
+After a week of experimenting with using [git](/use-git-to-plan-and-build-with-claude) and [jj](/use-jujutsu-to-plan-and-build-with-claude) to plan and build, I've landed on `jj` as the winner.
 
 ## Rebasing Kills the Git Workflow
 

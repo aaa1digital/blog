@@ -1,6 +1,5 @@
 ---
 title: Navigating to Get Things Done
-featured: true
 slug: navigating-to-get-things-done
 summary: As a navigator, show your team what to focus on and how to reach
   their destination. Trust them to raise concerns when things get hard, and trust

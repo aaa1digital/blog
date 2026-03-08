@@ -31,7 +31,7 @@ Thanks to [Mark](https://wondering.willow.camp/) for a few of these suggestions!
 
 ## Performance & Maintenance
 
-- Test optimization - [Reduced markdown content in slow Mermaid tests](https://enumerator.dev/speeding-up-willow-camp-s-post_test-rb-by-99)
+- Test optimization - [Reduced markdown content in slow Mermaid tests](/speeding-up-willow-camp-s-post_test-rb-by-99)
 - Parallel testing is temporarily disabled for stability (on my machine ☹️)
 - Security update - Brakeman updated from 7.0.2 to 7.1.0
 - Code quality - Multiple linting fixes applied

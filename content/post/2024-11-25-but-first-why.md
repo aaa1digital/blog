@@ -1,6 +1,5 @@
 ---
 title: But First, Why?
-featured: true
 slug: but-first-why
 summary: Strategy first. Technology follows. But first, always figure out
   why.

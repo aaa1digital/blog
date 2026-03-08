@@ -20,13 +20,17 @@
         {{ .Content }}
     </section>
 
-    {{ with .Params.categories }}
+    {{ with .GetTerms "tags" }}
         <div class="flex flex-wrap gap-2 mt-8 pt-6 border-t border-base-300">
             {{ range . }}
-                <a class="badge badge-outline badge-primary" href="{{ "categories/" | absURL }}{{ . | urlize }}/">{{ . }}</a>
+                <a class="badge badge-outline badge-primary" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
             {{ end }}
         </div>
     {{ end }}
+
+    <footer class="mt-8 pt-6 border-t border-base-300">
+        <p>📫 <a href="https://letterbird.co/cassia">Reply to this post by email.</a></p>
+    </footer>
 
 </article>
 {{ end }}

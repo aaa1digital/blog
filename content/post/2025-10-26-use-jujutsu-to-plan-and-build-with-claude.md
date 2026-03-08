@@ -19,7 +19,7 @@ I was skeptical.
 
 He writes like someone trying to prompt inject your LLM. But he's always written that way.
 
-I tried beads, and it was pretty good. I wrote all of [uplift](https://enumerator.dev/uplift) using beads.
+I tried beads, and it was pretty good. I wrote all of [uplift](/uplift) using beads.
 
 But it was also pretty buggy. I noticed I had multiple `bd` daemons running and checking git status. Not cool.
 

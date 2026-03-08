@@ -2,7 +2,7 @@
 title: Use Precomputed Hashes Instead of BCrypt in Test
 slug: use-precomputed-hashes-instead-of-bcrypt-in-test
 summary: I asked Claude to find the slowest test file again after my success
-  [earlier today](https://enumerator.dev/speeding-up-willow-camp-s-post_test-rb-by-99)
+  [earlier today](/speeding-up-willow-camp-s-post_test-rb-by-99)
   and Claude found a call to BCrypt in my fixtures that was gobbling up time.
 date: '2025-07-21T00:55:00+00:00'
 tags:
@@ -12,7 +12,7 @@ tags:
 - rails
 ---
 
-I asked Claude to find the slowest test file again after my success [earlier today](https://enumerator.dev/speeding-up-willow-camp-s-post_test-rb-by-99) and Claude found a call to BCrypt in my fixtures that was gobbling up time.
+I asked Claude to find the slowest test file again after my success [earlier today](/speeding-up-willow-camp-s-post_test-rb-by-99) and Claude found a call to BCrypt in my fixtures that was gobbling up time.
 
 I need user records all over the place in my test and each new user is a new call to encrypt a password.
 

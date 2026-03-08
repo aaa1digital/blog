@@ -19,7 +19,10 @@ gitstar = false
 post = '/:slug/'
 
 [taxonomies]
-category = 'categories'
+tag = 'tags'
+
+[permalinks.term]
+tags = '/t/:slug/'
 
 [markup]
 [markup.highlight]

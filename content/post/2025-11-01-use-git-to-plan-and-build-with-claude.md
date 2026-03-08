@@ -11,7 +11,7 @@ tags:
 
 ![Git-Icon-1788C.png](/images/use-git-to-plan-and-build-with-claude.png)
 
-When I shared [my new JJ and Claude workflow last week](https://enumerator.dev/use-jujutsu-to-plan-and-build-with-claude), I wondered whether JJ was too much friction for developers. It requires learning a new version-control tool in addition to learning to use Claude. I had an idea in the back of my mind to use plain git for this.
+When I shared [my new JJ and Claude workflow last week](/use-jujutsu-to-plan-and-build-with-claude), I wondered whether JJ was too much friction for developers. It requires learning a new version-control tool in addition to learning to use Claude. I had an idea in the back of my mind to use plain git for this.
 
 And then Claude did it for me!
 

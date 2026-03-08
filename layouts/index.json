@@ -20,7 +20,7 @@
 				"content_html": {{ $s }},
 				"date_published": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
 				"url": "{{ .Permalink }}"
-				{{- with .Params.categories -}}
+				{{- with .Params.tags -}}
 				,
 				"tags": {{ . | jsonify }}
 				{{- end }}

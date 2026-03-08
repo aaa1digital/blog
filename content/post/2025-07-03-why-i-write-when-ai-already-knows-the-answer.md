@@ -14,7 +14,7 @@ I have always been a writer. I haven't kept all my writing, but I've always enjo
 
 ## Why I Write
 
-I write to understand. To explore. And to see things from a new perspective. My writing isn't about telling people how things work so much as it is about taking readers on a journey with me. In my post about [choosing a managed Postgres instance](https://enumerator.dev/should-i-use-a-managed-postgres-instance), I could have answered the question in the title in one sentence: I decided on a managed Postgres instance because it is more reliable and has better data retention guarantees. 
+I write to understand. To explore. And to see things from a new perspective. My writing isn't about telling people how things work so much as it is about taking readers on a journey with me. In my post about [choosing a managed Postgres instance](/should-i-use-a-managed-postgres-instance), I could have answered the question in the title in one sentence: I decided on a managed Postgres instance because it is more reliable and has better data retention guarantees. 
 
 But that would have been boring, and an AI could have told you that easily.
 

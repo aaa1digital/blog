@@ -94,7 +94,7 @@ This is an important distinction to make. The agent's capabilities and system pr
 
 More cautious agents will confirm actions with the user and detect when the conversation is drifting, keeping the context focused on the task at hand.
 
-No agent is perfect, which is why I've explored using the [Jujutsu VCS to give the agent memory between sessions and narrow the context the LLM receives on each turn](https://enumerator.dev/use-jujutsu-to-plan-and-build-with-claude).
+No agent is perfect, which is why I've explored using the [Jujutsu VCS to give the agent memory between sessions and narrow the context the LLM receives on each turn](/use-jujutsu-to-plan-and-build-with-claude).
 
 
 ```mermaid

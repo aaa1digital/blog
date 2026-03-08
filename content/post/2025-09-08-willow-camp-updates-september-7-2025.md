@@ -20,7 +20,7 @@ I also fiddled around with auto-generating OG images for each blog. I wrote a sc
 
 Here's what the tiled image looks like for enumerator.dev.
 
-![willow.camp tile](https://enumerator.dev/tiled_1F3D5_1200x630.png)
+![willow.camp tile](/tiled_1F3D5_1200x630.png)
 
 Ultimately, the best approach for images is to enable users to upload them instead of doing some clever auto-generation. I'm going to put this on my project board and figure out how to do it. Since storage costs me, I might need to change the license on willow.camp and start charging for image uploads.
 

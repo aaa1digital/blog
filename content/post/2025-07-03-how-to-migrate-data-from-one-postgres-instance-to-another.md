@@ -9,7 +9,7 @@ tags:
 - willow-camp
 ---
 
-My first version of willow.camp [ran a Postgres instance on the same container as the app](https://enumerator.dev/should-i-use-a-managed-postgres-instance). Before going to production, I had to migrate the data from the local Postgres instance to the managed instance.
+My first version of willow.camp [ran a Postgres instance on the same container as the app](/should-i-use-a-managed-postgres-instance). Before going to production, I had to migrate the data from the local Postgres instance to the managed instance.
 
 I had a whopping 50-some records in the database. So, of course,  could have used the [willow_camp_cli](https://github.com/cassiascheffer/willow_camp_cli) to migrate them, but I wanted to do it the hard way. Because sometimes the hard way is fun. At least, it's fun when it's much lower stakes than working on a large production app.
 

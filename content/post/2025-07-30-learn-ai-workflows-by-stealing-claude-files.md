@@ -48,7 +48,7 @@ Keep it cool. If the LLM wanders off into the woods to build a tree fort when yo
 
 Ask the LLM what went wrong:
 - "I noticed we struggled to solve this. Analyze our conversation and give me pointers on how to find a solution sooner." This is a good prompt because sometimes, some incorrect context or weird code misdirects the LLM. 
-- "We have struggled to find a solution. Explain to me why you thought this was the right path forward?" This is an excellent prompt for getting the LLM to reveal its thinking. I have learned from this prompt that it is **very important** to [correct the LLM early and often](https://enumerator.dev/what-to-do-when-ai-makes-a-mistake). If you don't, you both might misunderstand something. Once the LLM is off track, I ask for a [session summary](https://github.com/cassiascheffer/dotfiles/blob/main/.claude/commands/session-summary.md), clear the chat and start over.
+- "We have struggled to find a solution. Explain to me why you thought this was the right path forward?" This is an excellent prompt for getting the LLM to reveal its thinking. I have learned from this prompt that it is **very important** to [correct the LLM early and often](/what-to-do-when-ai-makes-a-mistake). If you don't, you both might misunderstand something. Once the LLM is off track, I ask for a [session summary](https://github.com/cassiascheffer/dotfiles/blob/main/.claude/commands/session-summary.md), clear the chat and start over.
 
 ## Takeways
 

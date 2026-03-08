@@ -15,7 +15,7 @@
 {{ end }}
 {{ range (.Paginate $pages).Pages }}
 <article class="py-3 flex flex-wrap items-baseline gap-x-3">
-    <a class="text-lg font-semibold text-base-content hover:text-primary" href="{{ .Permalink }}">{{ .Title }}</a>
+    <a class="text-lg font-semibold text-base-content hover:text-primary" href="{{ .RelPermalink }}">{{ .Title }}</a>
     <span class="text-sm text-base-content/50">
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
         {{ with .ReadingTime }}
