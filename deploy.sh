@@ -19,12 +19,7 @@ BUILD_DIR="$SCRIPT_DIR/public"
 ENDPOINT="https://${DO_SPACES_REGION}.digitaloceanspaces.com"
 
 echo "Building site..."
-HUGO_OUTPUT=$(hugo --source "$SCRIPT_DIR" --minify --cleanDestinationDir --printPathWarnings 2>&1)
-echo "$HUGO_OUTPUT"
-if echo "$HUGO_OUTPUT" | grep -q "Duplicate target paths:"; then
-  echo "Error: Duplicate target paths detected. Aborting deploy." >&2
-  exit 1
-fi
+hugo --source "$SCRIPT_DIR" --minify --cleanDestinationDir
 
 echo "Syncing to s3://${DO_SPACES_BUCKET}..."
 s3cmd sync \

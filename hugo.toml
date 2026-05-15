@@ -9,11 +9,6 @@ pluralizeListTitles = false
 [params]
 description = 'A dev blog by Cassia'
 
-[params.plausible]
-enable = true
-domain = 'enumerator.dev'
-gitstar = false
-
 [permalinks]
 [permalinks.page]
 post = '/:slug/'
