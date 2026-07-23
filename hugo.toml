@@ -1,10 +1,12 @@
 baseURL = 'https://enumerator.dev/'
 locale = 'en-CA'
 title = 'enumerator.dev'
-paginate = 10
 rssLimit = 25
 enableRobotsTXT = true
 pluralizeListTitles = false
+
+[pagination]
+pagerSize = 10
 
 [params]
 description = 'A dev blog by Cassia'
