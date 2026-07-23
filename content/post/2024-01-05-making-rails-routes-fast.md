@@ -3,6 +3,7 @@ title: Making rails routes FAST!
 slug: making-rails-routes-fast
 summary: ''
 date: '2024-01-05T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4idei24"
 ---
 
 I work in a lot of Rails projects and one of my pet peeves is how long it takes to boot up Rails if all you need to do is view the generated routes with `rails routes`.

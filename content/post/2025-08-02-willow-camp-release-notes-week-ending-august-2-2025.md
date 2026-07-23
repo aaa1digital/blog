@@ -6,6 +6,7 @@ summary: It was a quiet week for willow.camp. The biggest thing I did was
 date: '2025-08-02T12:43:00+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrx6rmt2o"
 ---
 
 It was a quiet week for willow.camp. The biggest thing I did was to test out generating Open Graph images using a browser canvas. I also improved logging for Honeybadger Insights, which will help me find performance issues.

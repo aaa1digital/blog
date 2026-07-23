@@ -1,12 +1,15 @@
 {
   "private": true,
   "scripts": {
-    "build": "hugo && pagefind --site public"
+    "build": "hugo && pagefind --site public",
+    "deploy": "sequoia publish && build && sequoia inject",
+    "at-proto": "sequoia"
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "daisyui": "^5.7.0",
+    "sequoia-cli": "^0.5.7",
     "tailwindcss": "^4.2.1"
   },
   "devDependencies": {

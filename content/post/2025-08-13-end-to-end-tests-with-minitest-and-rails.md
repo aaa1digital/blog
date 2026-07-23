@@ -8,6 +8,7 @@ tags:
 - rails
 - capybra
 - minitest
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwz5vi24"
 ---
 
 willow.camp has a small system test suite that runs on CI. It used to use the out-of-the-box settings that come with Rails: Capybara, Selenium, etc. 

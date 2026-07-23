@@ -6,6 +6,7 @@ tags:
 - tools
 - ai
 - llm
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2rpew2s"
 ---
 
 As many people have I've been trying out a handful of LLMs to assist with coding. I've found them very useful tackling mundane tasks that might otherwise take me a few minutes, or at times hours, to accomplish on my own

@@ -7,6 +7,7 @@ summary: As a navigator, show your team what to focus on and how to reach
 date: '2025-10-07T11:55:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwd5sk2y"
 ---
 
 ![Photo by <a href="https://unsplash.com/@lureofadventure?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">[Ali Kazal](https://unsplash.com/@lureofadventure?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)</a> on <a href="https://unsplash.com/photos/person-holding-black-round-container-UU69D-_nwPI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">[Unsplash](https://unsplash.com/photos/person-holding-black-round-container-UU69D-_nwPI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)</a>](/images/navigating-to-get-things-done.jpg)

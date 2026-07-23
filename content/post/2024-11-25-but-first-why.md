@@ -6,6 +6,7 @@ summary: Strategy first. Technology follows. But first, always figure out
 date: '2024-11-25T00:00:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2x3ad2o"
 ---
 
 In my last post, [Strategy First](  /strategy-first/), I explored the importance of having principles behind technical strategy.

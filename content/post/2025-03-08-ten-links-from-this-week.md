@@ -3,6 +3,7 @@ title: Ten Links from This Week
 slug: ten-links-from-this-week
 summary: ''
 date: '2025-03-08T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzdfyq22"
 ---
 
 ## LLMs

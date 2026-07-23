@@ -7,6 +7,7 @@ tags:
 - vscode
 - shell
 - development-environment
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4kzf62s"
 ---
 
 I recently switched from vim to VS Code because so much of the setup was easier. I still miss some of the simplicity of vim, but in the end VS Code lets me focus more on my work and less on configuration.

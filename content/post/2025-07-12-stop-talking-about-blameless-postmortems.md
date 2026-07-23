@@ -7,6 +7,7 @@ summary: '"Blame" drags people down and makes them afraid of taking risks.
 date: '2025-07-12T17:14:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckry4pst2k"
 ---
 
 In tech, we talk about “Blameless Postmortems.” What does this mean? Why are we talking about blame?

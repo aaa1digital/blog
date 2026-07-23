@@ -7,6 +7,7 @@ summary: We'll if that's the case, you certainly want to CASCADE your DROP
 date: '2024-02-12T00:00:00+00:00'
 tags:
 - postgresql
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3y3u32i"
 ---
 
 A clean database is a good database, right? Right!

@@ -3,6 +3,7 @@ title: Optimizing GIFS with FFMPEG
 slug: optimizing-gifs-with-ffmpeg
 summary: ''
 date: '2017-04-25T12:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4yh2g2s"
 ---
 
 A few months back, I was working on an iOS app that delivered GIFs to users. The idea was that someone would visit one of our 3D photo booths and get an animated avatar created. We could then render animation frames to PNGs using our custom software. The problem was that some of our animations were rather long, so we needed to crunch the GIFs down to the smallest possible size.

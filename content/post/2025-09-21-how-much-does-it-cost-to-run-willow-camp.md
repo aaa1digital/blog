@@ -5,6 +5,7 @@ summary: ''
 date: '2025-09-21T12:21:00+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwo7eo2s"
 ---
 
 ![Photo by <a href="https://unsplash.com/@stellrweb?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">[StellrWeb](https://unsplash.com/@stellrweb?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)</a> on <a href="https://unsplash.com/photos/white-canon-cash-register-djb1whucfBY?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">[Unsplash](https://unsplash.com/photos/white-canon-cash-register-djb1whucfBY?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)</a>](/images/how-much-does-it-cost-to-run-willow-camp.jpg)

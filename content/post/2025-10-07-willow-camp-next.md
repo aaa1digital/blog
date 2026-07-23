@@ -7,6 +7,7 @@ summary: 'Now that I have a version of willow.camp I like, I want to be more
 date: '2025-10-07T01:26:24+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwirit2i"
 ---
 
 I have spent the past few weeks figuring out the future of willow.camp.

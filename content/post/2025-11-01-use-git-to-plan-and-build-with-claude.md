@@ -7,6 +7,7 @@ summary: Towards the end of the week, I was working in a codebase where I
 date: '2025-11-01T12:57:00+00:00'
 tags:
 - claude
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrvycay2r"
 ---
 
 ![Git-Icon-1788C.png](/images/use-git-to-plan-and-build-with-claude.png)

@@ -2,6 +2,7 @@
 title: Weird LLM Apps
 slug: weird-llm-apps
 date: '2025-03-08T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzal3o2m"
 ---
 
 In the past few weeks, I've used Claude to make small apps that have sometimes been useful to me and other times just for fun.

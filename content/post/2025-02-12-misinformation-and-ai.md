@@ -4,6 +4,7 @@ slug: misinformation-and-ai
 date: '2025-02-12T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2birk2y"
 ---
 
 Big surprise. AI is not neutral.

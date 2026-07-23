@@ -6,6 +6,7 @@ date: '2025-11-08T14:04:00+00:00'
 tags:
 - jj
 - claude
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrvvjce2f"
 ---
 
 ![Photo by <a href="https://unsplash.com/@lucaskphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">[Lucas Kepner](https://unsplash.com/@lucaskphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)</a> on <a href="https://unsplash.com/photos/black-and-red-usb-flash-drive-beside-silver-and-black-click-pen-Yn8D5B8C-eY?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">[Unsplash](https://unsplash.com/photos/black-and-red-usb-flash-drive-beside-silver-and-black-click-pen-Yn8D5B8C-eY?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)</a>](/images/planning-building-reviewing-why-the-jj-workflow-works-better-than-git.jpg)

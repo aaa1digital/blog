@@ -7,6 +7,7 @@ date: '2025-07-03T00:57:00+00:00'
 tags:
 - postgres
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryc2jt2o"
 ---
 
 My first version of willow.camp [ran a Postgres instance on the same container as the app](/should-i-use-a-managed-postgres-instance). Before going to production, I had to migrate the data from the local Postgres instance to the managed instance.

@@ -8,6 +8,7 @@ date: '2025-07-03T11:47:00+00:00'
 tags:
 - ai
 - writing
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckry7dmg2m"
 ---
 
 I have always been a writer. I haven't kept all my writing, but I've always enjoyed it. Many of my recent blog posts are topics that are easily answerable by AI. I've asked myself, why write these posts when an AI can already answer these questions?

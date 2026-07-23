@@ -2,6 +2,7 @@
 title: Using the Wrong Language Model
 slug: using-the-wrong-language-model
 date: '2025-02-21T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzocin2c"
 ---
 
 In the image above (transcript below), I asked an LLM to "tell me a fun fact," it responded with a somewhat correct fact that was a bit mundane, perhaps because I know more about owls than this language model does.

@@ -8,6 +8,7 @@ summary: 'I''ve always struggled to maintain clean, useful dotfiles for myself.
 date: '2025-07-20T13:16:00+00:00'
 tags:
 - development-environment
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxzxqg2m"
 ---
 
 I've always struggled to maintain clean, useful dotfiles for myself. Somehow, they work amazingly one day, and then I have to do a clean install, and everything is broken. 

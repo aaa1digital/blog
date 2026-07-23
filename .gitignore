@@ -4,3 +4,5 @@ resources/
 hugo_stats.json
 node_modules/
 .wrangler/
+
+.sequoia-state.json

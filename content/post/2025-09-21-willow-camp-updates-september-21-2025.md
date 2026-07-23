@@ -6,6 +6,7 @@ date: '2025-09-21T12:58:00+00:00'
 tags:
 - willow-camp
 - release-notes
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwlkeu2f"
 ---
 
 Quiet on the updates this week. I could rename "Major Features" to "Major Worries" because I've spent more time worrying about how images should work than testing them with real users!

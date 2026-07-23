@@ -8,6 +8,7 @@ date: '2024-07-17T00:00:00+00:00'
 tags:
 - graphql
 - schema-stitching
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3kboa2s"
 ---
 
 I work on a project that uses [schema stitching and type merging](https://the-guild.dev/graphql/stitching/docs/approaches/type-merging) to merge subschemas into a gateway superschema.

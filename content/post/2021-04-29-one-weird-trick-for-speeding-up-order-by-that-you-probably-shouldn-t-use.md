@@ -9,6 +9,7 @@ tags:
 - postgresql
 - sql
 - performance
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4nphi2s"
 ---
 
 I originally posted this on [dev.to](https://dev.to/cassidycodes/one-weird-trick-for-speeding-up-order-by-that-you-probably-shouldn-t-use-4pk5), and I'm reposting it here because I often link people to it when they are trying to understand Postgres performance issues.

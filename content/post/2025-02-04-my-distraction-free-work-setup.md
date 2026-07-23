@@ -5,6 +5,7 @@ summary: ''
 date: '2025-02-04T00:00:00+00:00'
 tags:
 - random
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2mdiw2s"
 ---
 
 I have worked from home for most of my career and have gone through a few different work space setups to make the most comfortable, productive environment for myself. I am someone who finds office spaces incredibly distracting. They are useful for face-to-face conversations and collaboration, but when I need focus time, I need a quiet, distraction-free environment.

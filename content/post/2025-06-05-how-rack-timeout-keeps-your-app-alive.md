@@ -9,6 +9,7 @@ tags:
 - performance
 - ruby
 - rails
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryn3332o"
 ---
 
 [Rack::Timeout](https://github.com/zombocom/rack-timeout) is a library that monitors long-running requests in a Ruby app and kills them if they take too long. The default configuration in Rack::Timeout is to kill requests that take 15 seconds or longer.

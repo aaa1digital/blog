@@ -6,6 +6,7 @@ date: '2025-02-19T00:00:00+00:00'
 tags:
 - random
 - good-hack
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzwhco2s"
 ---
 
 > [A] “good hack” was some feat of technical virtuosity undertaken for pure pleasure rather than necessity, like programming a mainframe the size of a dozen refrigerators to play a song.  

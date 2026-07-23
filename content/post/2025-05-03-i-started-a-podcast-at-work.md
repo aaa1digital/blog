@@ -3,6 +3,7 @@ title: I Started a Podcast at Work
 slug: i-started-a-podcast-at-work
 summary: People love talking about their work. And I love listening.
 date: '2025-05-03T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryv6tg2d"
 ---
 
 I haven't been blogging as much lately because my creative energy has been focused on creating a podcast that I share internally at work. In this post, I'll discuss how I came up with the idea, the format of the podcast, and some reflections on it (spoiler alert: it's fun!).

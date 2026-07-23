@@ -2,6 +2,7 @@
 title: 'The Toaster Didn''t Trip the Breaker: or, Why the Container Died'
 slug: the-toaster-didn-t-trip-the-breaker-or-why-the-container-died
 date: '2024-09-24T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3hjlm2f"
 ---
 
 Ah, morning tea. My favourite. Plug the kettle in and get it going. Oh! How about some toast to go with that. Plug the toaster in and pop a nice slice of sour dough bread in. My favourite.

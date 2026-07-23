@@ -6,6 +6,7 @@ summary: I hate to break it to you, but most code is fueled with vibes. How
 date: '2025-05-28T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrypryw2s"
 ---
 
 > There's a new kind of coding I call 'vibe coding', where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.

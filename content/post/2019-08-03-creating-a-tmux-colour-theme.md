@@ -8,6 +8,7 @@ tags:
 - dotfiles
 - dracula
 - tmux
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4t4ct2k"
 ---
 
 I recently decided to use the [Dracula](https://draculatheme.com/) in my coding environment. Love it or hate it, I've been working with Vim and [tmux](https://github.com/tmux/tmux) for the past two years, and I inherited my Vim and tmux configurations from someone else. I dove headfirst into this environment and got used to it pretty quickly, but I never spent much time configuring it.

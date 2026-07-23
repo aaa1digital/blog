@@ -6,6 +6,7 @@ summary: As software developers it is our job to test our assumptions. So
 date: '2024-12-20T00:00:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2uhdi22"
 ---
 
 As software developers we have to make assumptions. Making assumptions is our job.

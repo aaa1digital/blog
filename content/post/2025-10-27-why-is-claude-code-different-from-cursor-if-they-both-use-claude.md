@@ -6,6 +6,7 @@ date: '2025-10-27T13:30:00+00:00'
 tags:
 - ai
 - claude
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrw322w2d"
 ---
 
 I get this question often. Here's how the story goes:

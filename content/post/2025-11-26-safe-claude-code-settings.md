@@ -7,6 +7,7 @@ date: '2025-11-26T03:08:00+00:00'
 tags:
 - claude
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrvssfl2o"
 ---
 
 Here are a few commands I have in my Claude Code deny-list to prevent bad things from happening. I wish Claude shipped with these by default!

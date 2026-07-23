@@ -6,6 +6,7 @@ date: '2025-08-09T20:51:00+00:00'
 tags:
 - willow-camp
 - hanami
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrx3tt52c"
 ---
 
 Really quiet week for willow.camp this week.

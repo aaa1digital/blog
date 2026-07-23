@@ -6,6 +6,7 @@ summary: Problems that matter are problems business leaders care about. Learn
 date: '2025-02-17T00:00:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzz5ci2r"
 ---
 
 > Good developers solve problems, great developers find problems.

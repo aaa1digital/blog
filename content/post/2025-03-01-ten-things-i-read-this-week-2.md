@@ -5,6 +5,7 @@ summary: ''
 date: '2025-03-01T00:00:00+00:00'
 tags:
 - links
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzg3tw2m"
 ---
 
 This week's post is a bit less organized because I was travelling this week.

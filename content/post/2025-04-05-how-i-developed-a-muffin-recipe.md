@@ -3,6 +3,7 @@ title: How I Developed a Muffin Recipe
 slug: how-i-developed-a-muffin-recipe
 summary: If you like muffins and software, you are in the right place.
 date: '2025-04-05T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryxtrc2y"
 ---
 
 Today, this is a foodie blog.

@@ -7,6 +7,7 @@ summary: I always ship multiple milestones. Too many projects fail to deliver
 date: '2025-03-28T00:00:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrz2ks22z"
 ---
 
 In the past few months, I've worked on projects with several different teams across my company. I've noticed different styles of planning and executing projects, which has caused me to reflect on the system I've developed for project planning.

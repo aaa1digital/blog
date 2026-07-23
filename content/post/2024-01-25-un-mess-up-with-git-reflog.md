@@ -2,6 +2,7 @@
 title: Un-mess Up with Git reflog!
 slug: un-mess-up-with-git-reflog
 date: '2024-01-25T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks45mn32o"
 ---
 
 Have you ever done this thinking "nah, I'm good, I know what I'm doing":

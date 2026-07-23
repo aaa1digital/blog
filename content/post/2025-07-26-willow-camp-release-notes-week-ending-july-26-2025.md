@@ -5,6 +5,7 @@ summary: ''
 date: '2025-07-26T12:20:00+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxmhci2s"
 ---
 
 Here's everything I did on willow.camp this week. It blows my mind how much I can get done when I'm having fun! I work on this app for about an hour every morning and evening.

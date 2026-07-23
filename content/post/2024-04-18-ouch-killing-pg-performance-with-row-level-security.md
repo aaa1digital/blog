@@ -6,6 +6,7 @@ tags:
 - postgresql
 - foot-gun
 - performance
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3praa24"
 ---
 
 Postgres 11 and higher has a feature called Row Security Policies, or Row-Level Security, which is a great feature for restricting access to rows in a tabel on a per-user basis.

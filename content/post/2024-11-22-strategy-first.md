@@ -6,6 +6,7 @@ summary: Technical strategy is not about technology choices. It is about
 date: '2024-11-22T00:00:00+00:00'
 tags:
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks37etc2y"
 ---
 
 With the new year looming, I've been thinking about technical strategy. What does it mean for an organization to have a technical strategy? How is technical strategy related to business strategy?

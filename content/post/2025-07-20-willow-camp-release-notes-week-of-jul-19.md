@@ -7,6 +7,7 @@ date: '2025-07-20T18:13:00+00:00'
 tags:
 - willow-camp
 - release-notes
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxul332k"
 ---
 
 ## Features Added

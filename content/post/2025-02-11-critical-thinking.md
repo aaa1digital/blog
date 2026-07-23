@@ -4,6 +4,7 @@ slug: critical-thinking
 date: '2025-02-11T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2e5qu2f"
 ---
 
 I am beginning to think that the failings of AI are a reflection of the failings of our own socio-cultural systems.

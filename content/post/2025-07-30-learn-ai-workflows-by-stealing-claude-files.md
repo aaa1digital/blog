@@ -8,6 +8,7 @@ date: '2025-07-30T14:09:20+00:00'
 tags:
 - ai
 - llm
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxe7hd2o"
 ---
 
 When Harper Reed first published "[My LLM codegen workflow atm](https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/)", I was hooked. 

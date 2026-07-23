@@ -8,6 +8,7 @@ date: '2025-03-18T00:00:00+00:00'
 tags:
 - career-growth
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrz5bng2s"
 ---
 
 Early in my career, a mentor cautioned me, "One day, you won't feel like you've learned anything in weeks. Work will feel slow and difficult. " They said, "But that's okay. Learning comes in spikes and plateaus." I am paraphrasing, of course, but their observation has been accurate throughout my career.

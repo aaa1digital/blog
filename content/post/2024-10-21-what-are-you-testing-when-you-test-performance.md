@@ -2,6 +2,7 @@
 title: What are you testing when you test performance?
 slug: what-are-you-testing-when-you-test-performance
 date: '2024-10-21T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3c4wl2k"
 ---
 
 I was working on a project recently that had a set of tests titled "Benchmark Tests." "Oh, nice," I thought, "someone was thinking about performance when they wrote this."

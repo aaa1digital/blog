@@ -6,6 +6,7 @@ summary: Working with AI will mean that we can focus on outcomes, systems
 date: '2025-02-09T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2jloi22"
 ---
 
 Our jobs are changing. Fast.

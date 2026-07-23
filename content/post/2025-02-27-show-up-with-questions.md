@@ -4,6 +4,7 @@ slug: show-up-with-questions
 summary: Curiosity is my brand word, apparently. And I stand by it. Without
   curiosity, our work falls apart, whether in person or remote.
 date: '2025-02-27T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzitr62s"
 ---
 
 I sat down with [Jack Hannah](https://www.linkedin.com/in/jack-hannah/) from Tuple a few months ago to talk about remote work.

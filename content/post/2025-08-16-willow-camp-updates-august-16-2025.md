@@ -7,6 +7,7 @@ summary: It felt like a quiet week on willow.camp but somehow I still got
 date: '2025-08-16T12:32:00+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwwga32k"
 ---
 
 It felt like a quiet week on willow.camp but somehow I still got lots done.

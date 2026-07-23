@@ -4,6 +4,7 @@ slug: excellent-engineers
 summary: An excellent engineer cares about the business, gets the job done,
   and confidently makes good decisions without guidance.
 date: '2025-02-27T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzllmw2m"
 ---
 
 I recently read Sean Goedecke's "[What can strong engineers do that weak engineers can't?](https://www.seangoedecke.com/weak-engineers/)."

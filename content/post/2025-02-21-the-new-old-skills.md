@@ -7,6 +7,7 @@ summary: 'AI hype has created plenty of fear about being replaced by robot
 date: '2025-02-21T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrzr2jc2z"
 ---
 
 AI hype has created plenty of fear about being replaced by robot overlords, which has made me ask myself: What are the essential, non-replaceable parts of our jobs?

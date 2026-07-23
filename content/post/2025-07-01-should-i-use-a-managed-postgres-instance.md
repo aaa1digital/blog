@@ -8,6 +8,7 @@ date: '2025-07-01T13:04:00+00:00'
 tags:
 - postgres
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryeqj62s"
 ---
 
 I asked myself this question while developing willow.camp and decided to use a managed instance before sharing willow.camp with the world. In this post, I’ll explain my thought process and how it changed as I finished off willow.camp’s blogging features.

@@ -2,6 +2,7 @@
 title: What is Composition in Object Oriented Programming?
 slug: what-is-composition-in-object-oriented-programming
 date: '2024-11-22T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks34k4i2r"
 ---
 
 🎓

@@ -6,6 +6,7 @@ summary: This is a short blog post identifying three common patterns you
 date: '2025-07-31T19:51:51+00:00'
 tags:
 - performance
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxbjp32k"
 ---
 
 ## Normal Memory Usage

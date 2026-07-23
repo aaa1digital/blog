@@ -6,6 +6,7 @@ date: '2025-10-07T11:25:05+00:00'
 tags:
 - willow-camp
 - release-notes
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwfwny24"
 ---
 
 I've spent most of my willow.camp work on finding a new backend language. But I've still updated the Rails app! Here's what's changed since my last update.

@@ -7,6 +7,7 @@ summary: I finally settled on willow.camp because I realized I wanted to
 date: '2025-06-30T12:25:59+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryhlht2k"
 ---
 
 In my last post I forgot to explain the name “willow.camp.” It’s quite simple. We have a very cute dog named Willow and I thought I’d name this cute blogging service after him and “camp” was a great TLD that made me think of setting up camp and reading a good book. 

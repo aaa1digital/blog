@@ -5,6 +5,7 @@ date: '2025-02-15T00:00:00+00:00'
 tags:
 - ai
 - organizational-culture
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks243zs2z"
 ---
 
 [AI is changing my job and yours](  /ai-will-change-my-job-and-yours/), and [it is a reflection of the failings of our socio-cultural and technical systems](  /critical-thinking/).

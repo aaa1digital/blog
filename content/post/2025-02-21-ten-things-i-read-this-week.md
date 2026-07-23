@@ -6,6 +6,7 @@ date: '2025-02-21T00:00:00+00:00'
 tags:
 - reading-list
 - links
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrztphy2r"
 ---
 
 ## Software Development

@@ -5,6 +5,7 @@ summary: ''
 date: '2018-05-26T12:00:00+00:00'
 tags:
 - sql
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4vt4q2r"
 ---
 
 Recently, I needed to build a query that would transform data in our database into a format that we posted to ElasticSearch. I'll use the example of blog posts here since they're easy for everyone to grasp. Imagine that each post can have many tags, and you want one field on ElasticSearch with the tag IDs and another field that has the tag names and descriptions.

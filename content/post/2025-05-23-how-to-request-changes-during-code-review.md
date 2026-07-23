@@ -3,6 +3,7 @@ title: How to Request Changes During Code Review
 slug: how-to-request-changes-during-code-review
 summary: Friends don't let friends deploy bugs.
 date: '2025-05-23T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckryshuy24"
 ---
 
 A typical pattern among developers is that they want to be kind to one another, so they leave comments on pull requests (PRs) without explicit approval or requested changes.

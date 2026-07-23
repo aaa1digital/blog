@@ -2,6 +2,7 @@
 title: Schema Stitching 101 with GraphQL Tools
 slug: schema-stitching-101-with-graphql-tools
 date: '2024-09-25T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3esul2k"
 ---
 
 [GraphQL Tools is a powerful library and has a great handbook](https://the-guild.dev/graphql/stitching/handbook) to get you started.

@@ -10,6 +10,7 @@ tags:
 - performance
 - ruby
 - rails
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxxasc2y"
 ---
 
 I just asked Claude to speed up the slowest test file in willow.camp. post_test.rb was taking over 1 second to execute. For a tiny Ruby app, that's a long time.

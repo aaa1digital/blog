@@ -5,6 +5,7 @@ summary: ''
 date: '2024-02-02T00:00:00+00:00'
 tags:
 - big-words
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks42tpy24"
 ---
 
 What should you do if you think your program has gained connascence? That's right, connascence. Not conscience!

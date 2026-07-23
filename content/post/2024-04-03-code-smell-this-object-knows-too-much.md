@@ -5,6 +5,7 @@ summary: ''
 date: '2024-04-03T00:00:00+00:00'
 tags:
 - coding-style
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks3sm562s"
 ---
 
 One day in your coding journey you might run into a linting error like this:

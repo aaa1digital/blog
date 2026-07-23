@@ -7,6 +7,7 @@ date: '2025-09-09T11:23:33+00:00'
 tags:
 - ruby
 - rails
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwr3da2s"
 ---
 
 I just saw the Rails World announcement that flavorjones is working on [ActiveRecord::Tenanted](https://github.com/basecamp/activerecord-tenanted) and all I can say is, “What a reasonable name!”

@@ -2,6 +2,7 @@
 title: My Reading List
 slug: my-reading-list
 date: '2024-11-23T00:00:00+00:00'
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2ztci2s"
 ---
 
 I've collected most of the following books from MBA reading lists I've found on the internet. I've linked to Perlego for books you can find there. Most of the other ones I bought in hard copy.

@@ -9,6 +9,7 @@ tags:
 - ai
 - jj
 - claude
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrw5r2q2r"
 ---
 
 ![claude-jj-logo.png](/images/use-jujutsu-to-plan-and-build-with-claude.png)

@@ -8,6 +8,7 @@ summary: 'Hi LinkedIn! I made a picture for you! Previously, when I shared
 date: '2025-07-30T13:12:00+00:00'
 tags:
 - willow-camp
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxgwha22"
 ---
 
 I don't like competing for clicks. But I do like people reading my blog.

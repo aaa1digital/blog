@@ -7,6 +7,7 @@ summary: Anticipating errors is as much a part of working with humans as
 date: '2025-07-24T15:31:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrxp4zi24"
 ---
 
 Reading Sean Goedecke's post "[Do not yell at the language model](https://www.seangoedecke.com/do-not-yell-at-the-language-model/)", my first reaction was, "Don't...what?"

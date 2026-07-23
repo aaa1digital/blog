@@ -6,6 +6,7 @@ date: '2025-09-08T00:20:35+00:00'
 tags:
 - willow-camp
 - release-notes
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrwtqby2s"
 ---
 
 It's been a busy month! I took some time off for a much-needed vacation and forgot to post about willow.camp. I've worked on some fun features in the past few weeks.

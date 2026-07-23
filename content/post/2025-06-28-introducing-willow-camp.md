@@ -10,6 +10,7 @@ tags:
 - stimulus
 - willow-camp
 - rails
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrckrykcby22"
 ---
 
 I've been working on a side project and am finally ready to share it! My blog, enumerator.dev, is now hosted on my platform called [willow.camp](https://willow.camp). 

@@ -8,6 +8,7 @@ tags:
 - weird
 - ruby
 - coding-style
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks4cwkj2s"
 ---
 
 In a recent project, I was working with a method call from a library that used some meta-programming to define a `get` method. I wasn't certain what the correct signature was, so I thought I'd try some things out.

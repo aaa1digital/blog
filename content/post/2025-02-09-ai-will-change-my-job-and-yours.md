@@ -4,6 +4,7 @@ slug: ai-will-change-my-job-and-yours
 date: '2025-02-09T00:00:00+00:00'
 tags:
 - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2gunk2y"
 ---
 
 If you had asked me how AI has changed my work a few months ago, I would have said that I get a few tedious tasks done faster and use it for a bit of research, but my job hasn't changed much otherwise.
