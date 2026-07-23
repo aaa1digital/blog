@@ -16,7 +16,9 @@ There are no tests or linters.
 
 ## Deployment
 
-The site is built and deployed by Cloudflare (Workers Builds) from the GitHub repository — pushes to `main` trigger a build. `wrangler.jsonc` configures everything wrangler can own: `build.command` (`npm run build`) runs automatically as part of `wrangler deploy`, and `public/` is served as static assets with `not_found_handling: "404-page"` (so `404.html` is used). There is no Worker script — assets only.
+The site is built and deployed by Cloudflare (Workers Builds) from the GitHub repository — pushes to `main` trigger a build. `wrangler.jsonc` configures everything wrangler can own: `build.command` (`npm run deploy`) runs automatically as part of `wrangler deploy`, and `public/` is served as static assets with `not_found_handling: "404-page"` (so `404.html` is used). There is no Worker script — assets only.
+
+`npm run deploy` wraps the build with atproto syndication via `sequoia-cli`: `sequoia publish && npm run build && sequoia inject`. Despite the name, it doesn't deploy anything itself — it produces `public/`; wrangler does the actual deploy. `sequoia` needs atproto credentials, provided as build environment variables in the Cloudflare dashboard.
 
 Only two things live in the Cloudflare dashboard, because they can't go in wrangler.jsonc: the deploy command `npx wrangler deploy` (leave the dashboard build command empty — wrangler runs the build itself), and a `HUGO_VERSION` build environment variable (currently developed against 0.161.1). Pinning `HUGO_VERSION` matters: the build image's default Hugo predates features this site uses (`css.TailwindCSS`, `[pagination].pagerSize` need ≥ 0.128).
 

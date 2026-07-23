@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "build": "hugo && pagefind --site public",
-    "deploy": "sequoia publish && build && sequoia inject",
+    "deploy": "sequoia publish && npm run build && sequoia inject",
     "at-proto": "sequoia"
   },
   "dependencies": {
