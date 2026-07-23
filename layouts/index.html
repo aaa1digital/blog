@@ -1,6 +1,8 @@
 {{ define "main" }}
 
-{{ if not .Paginator.HasPrev }}
+{{ $paginator := .Paginate (where .Site.RegularPages "Type" "post") }}
+
+{{ if not $paginator.HasPrev }}
 {{ $featured := first 3 (where (where .Site.RegularPages "Type" "post") ".Params.featured" true) }}
 {{ if $featured }}
 <section class="mb-12">

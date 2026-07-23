@@ -21,3 +21,8 @@
 {{ range .AlternativeOutputFormats -}}
   {{ printf `<link rel="%s" href="%s" type="%s" title="%s">` .Rel .Permalink .MediaType.Type $.Site.Title | safeHTML }}
 {{ end -}}
+{{ if hugo.IsProduction }}
+<!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="PYLVGUCG" defer></script>
+<!-- / Fathom -->
+{{ end }}
