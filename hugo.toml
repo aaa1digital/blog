@@ -1,5 +1,5 @@
 baseURL = 'https://enumerator.dev/'
-languageCode = 'en-us'
+locale = 'en-CA'
 title = 'enumerator.dev'
 paginate = 10
 rssLimit = 25
