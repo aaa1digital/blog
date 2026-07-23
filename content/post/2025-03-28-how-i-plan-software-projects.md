@@ -32,13 +32,17 @@ I usually pick the second milestone as a more complex, gnarly problem. This way,
 
 ## Decision Points
 
-I find my point of no return. It is rare in coding projects to be able to walk away from a failed experiment entirely unless you know your decision points.
+I find the point of no return. A point of no return is a stage in the project when enough work has been done that you won't be able to reverse any decisions.
 
-When are the best times to collect early metrics and measure your success? At what point will I be so deep in the work that rolling it back would have technical consequences?
+Another name I've heard for this is a "one way door" versus a "two way door." There is no going back through a one way door but a two way door lets you go in and out easily.
+
+It is rare in coding projects to be able to walk away from a failed experiment entirely unless you know your point of no return. When does the project become a one way door?
+
+To find the point of no return I ask myself how early in this project I can collect metrics and pivot if I need to, and when will I be so deep in the work that rolling it back would have technical consequences.
 
 If I find my point of no return early in the project, I reconsider my plan and delay it as long as possible. I often develop a [Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) or expand-contract pattern to avoid this point.
 
-I collect data for my decision points and know what data I need early on in the project. Defining metrics before I start writing code ensures a project's success and simplifies questions that lead to scope creep.
+Defining metrics before I start writing code ensures a project's success and simplifies questions that lead to scope creep.
 
 ## Detail Each Task
 
@@ -46,9 +50,9 @@ Now comes the less fun but necessary part. I often do this task with the whole t
 
 We now break up the milestones and make tickets for them together. I've done this over calls, where someone plays a lo-fi hip-hop playlist, and we each work our way through a section of tickets. Then, finally, we review the tickets as a group so we are aligned on the direction and detail of the work.
 
-Depending on the project's scope, doing this work every two weeks or so is good. Too much detail too far into the future becomes wasted work. So, I ensure that we work through one milestone at a time and have enough work planned out to fill the next week while making room to pivot as needed.
+Depending on the project's scope, doing this work every two weeks or so is good. Too much detail too far into the future becomes wasted work. So, I ensure that we work through one milestone at a time and have enough work planned to fill the next week while making room to pivot as needed.
 
-I detail tasks in a language that anyone on my team can understand. One-line tickets or tickets with only a title are banned.
+I guide team members to detail tasks in a language that anyone on the team can understand. One-line tickets or tickets with only a title are banned.
 
 Ideally, a new team member could join the project, pick up a ticket, and get enough context to understand the ticket's intent, even if they don't understand the whole project yet.
 
@@ -72,7 +76,7 @@ Here, I define "done." What needs to be true for this
 ticket to be done?
 ```
 
-Most importantly, I do not solve the ticket in the description. The ticket defines "why" and "what," not "how."
+Most importantly, **I do not solve the ticket in the description**. The ticket defines "why" and "what," not "how." Each section should be no more than two to three bullet points.
 
 I trust the developer picking up the ticket to decide how they will do the work.
 
