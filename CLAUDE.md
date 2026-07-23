@@ -9,10 +9,16 @@ The Hugo source for https://enumerator.dev/, a personal dev blog. There is no Hu
 ## Commands
 
 - `npm install` — required once before building; the CSS pipeline shells out to `@tailwindcss/cli` in `node_modules`.
-- `hugo server` — local dev server with live reload.
-- `hugo` — production build into `public/`.
+- `hugo server` — local dev server with live reload. Search shows "Search index not available" here because the Pagefind index only exists after a full build.
+- `npm run build` — production build: `hugo` into `public/`, then Pagefind indexes it into `public/pagefind/`.
 
 There are no tests or linters.
+
+## Deployment
+
+The site is built and deployed by Cloudflare (Workers Builds) from the GitHub repository — pushes to `main` trigger a build. `wrangler.jsonc` configures everything wrangler can own: `build.command` (`npm run build`) runs automatically as part of `wrangler deploy`, and `public/` is served as static assets with `not_found_handling: "404-page"` (so `404.html` is used). There is no Worker script — assets only.
+
+Only two things live in the Cloudflare dashboard, because they can't go in wrangler.jsonc: the deploy command `npx wrangler deploy` (leave the dashboard build command empty — wrangler runs the build itself), and a `HUGO_VERSION` build environment variable (currently developed against 0.161.1). Pinning `HUGO_VERSION` matters: the build image's default Hugo predates features this site uses (`css.TailwindCSS`, `[pagination].pagerSize` need ≥ 0.128).
 
 ## Architecture
 
@@ -36,3 +42,7 @@ The home page emits several custom feeds beyond HTML (configured in `hugo.toml`,
 ### Templates
 
 `layouts/_default/baseof.html` is the shell (navbar/footer partials, max-w-xl main column). Mermaid diagrams are supported via a codeblock render hook (`layouts/_default/_markup/render-codeblock-mermaid.html`) and `static/js/mermaid.js` loaded on every page. Fathom analytics is injected in `head.html` only for production builds.
+
+### Search (Pagefind)
+
+The navbar has an expanding search field (`layouts/partials/navbar.html` + `static/js/search.js`, ⌘K/Ctrl+K shortcut) driven by Pagefind's JS API, lazy-loaded from `/pagefind/pagefind.js`. Only elements with `data-pagefind-body` (the `<article>` in `single.html`) are indexed. Result markup lives in `<template>` elements in the navbar partial — keep result classes there (not in JS strings) so Hugo build stats can see them for Tailwind.
