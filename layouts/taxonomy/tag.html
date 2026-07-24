@@ -8,7 +8,27 @@
 </header>
 
 {{ range .Paginator.Pages }}
-    {{ partial "card.html" . }}
+<article class="py-8 border-b border-base-content/15 last:border-b-0">
+
+    <h2 class="text-3xl font-bold mb-4">
+        <a class="text-base-content hover:text-primary" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </h2>
+
+    <div class="flex flex-wrap items-center gap-3 mb-6 text-sm text-base-content/50">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ with .ReadingTime }}
+            <span>&middot;</span>
+            <span>{{ . }} min read</span>
+        {{ end }}
+        {{ with .GetTerms "tags" }}
+            <span>&middot;</span>
+            {{ range . }}
+                <a class="badge badge-outline badge-primary badge-sm" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
+            {{ end }}
+        {{ end }}
+    </div>
+
+</article>
 {{ end }}
 
 {{ partial "pagination.html" . }}
