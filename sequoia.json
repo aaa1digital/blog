@@ -8,8 +8,10 @@
   "pdsUrl": "https://dapperling.us-west.host.bsky.network",
   "frontmatter": {
     "description": "summary",
-    "publishDate": "date"
+    "publishDate": "date",
+    "slugField": "slug"
   },
+  "pathTemplate": "/{slug}/",
   "publishContent": true,
   "bluesky": {
     "enabled": true
