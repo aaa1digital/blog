@@ -1,0 +1,75 @@
+{{- /*
+    slides — render a markdown slide deck as a daisyUI carousel.
+
+        {{< slides >}}
+        # Main title
+
+        --- notes
+        Notes for the first slide.
+
+        --- slide
+        ## First chapter
+        {{< /slides >}}
+
+    `--- slide` on its own line starts a new slide. `--- notes` starts the
+    current slide's notes, which render as that carousel item's caption. The
+    first slide needs no leading `--- slide`, and any slide may omit its notes.
+    A bare `---` is left untouched, so horizontal rules still work inside a
+    slide.
+
+    Slide bodies are rendered with RenderString, so they are full markdown —
+    including code fences and mermaid diagrams. Navigation is pure anchors
+    (no JavaScript) and wraps around at both ends.
+*/ -}}
+
+{{- $raw := replace (trim .Inner "\n") "\r\n" "\n" -}}
+{{- $raw = replaceRE `(?m)^[ \t]*---[ \t]*slide[ \t]*$` "@@SLIDE@@" $raw -}}
+{{- $raw = replaceRE `(?m)^[ \t]*---[ \t]*notes[ \t]*$` "@@NOTES@@" $raw -}}
+{{- $blocks := split $raw "@@SLIDE@@" -}}
+{{- $id := printf "slides-%d" .Ordinal -}}
+{{- $n := len $blocks -}}
+
+<div class="slides my-10">
+    {{- /* `flex` overrides daisyUI's `inline-flex`, which would otherwise pick up
+           baseline leading and leave a pale band above and below the track.
+           `bg-base-200` matches the caption strip, so a slide with no notes shows
+           an empty caption band rather than a bare gap where it would have been. */ -}}
+    <div class="carousel flex w-full rounded-box border border-base-300 bg-base-200">
+        {{- range $i, $block := $blocks -}}
+            {{- $parts := split $block "@@NOTES@@" -}}
+            {{- $body := trim (index $parts 0) "\n" -}}
+            {{- $notes := "" -}}
+            {{- if gt (len $parts) 1 -}}
+                {{- $notes = trim (delimit (after 1 $parts) "\n") "\n" -}}
+            {{- end -}}
+            {{- $num := add $i 1 -}}
+            {{- $prev := cond (eq $i 0) $n $i -}}
+            {{- $next := cond (eq $i (sub $n 1)) 1 (add $i 2) -}}
+        <figure id="{{ $id }}-{{ $num }}" class="carousel-item w-full flex-col" aria-label="Slide {{ $num }} of {{ $n }}">
+            <div class="relative aspect-video w-full shrink-0 bg-base-100">
+                <div class="slide-body absolute inset-0 overflow-y-auto p-8" tabindex="0">
+                    {{ $.Page.RenderString (dict "display" "block") $body }}
+                </div>
+                {{- if gt $n 1 }}
+                <div class="not-prose absolute top-1/2 right-5 left-5 flex -translate-y-1/2 transform justify-between">
+                    <a href="#{{ $id }}-{{ $prev }}" class="btn btn-circle" aria-label="Previous slide">❮</a>
+                    <a href="#{{ $id }}-{{ $next }}" class="btn btn-circle" aria-label="Next slide">❯</a>
+                </div>
+                {{- end }}
+            </div>
+            {{- with $notes }}
+            <figcaption class="slide-notes w-full grow border-t border-base-300 bg-base-200 px-8 py-4 text-sm text-base-content/70">
+                {{ $.Page.RenderString (dict "display" "block") . }}
+            </figcaption>
+            {{- end }}
+        </figure>
+        {{- end }}
+    </div>
+    {{- if gt $n 1 }}
+    <div class="not-prose flex w-full flex-wrap justify-center gap-2 py-2">
+        {{- range $i, $block := $blocks }}
+        <a href="#{{ $id }}-{{ add $i 1 }}" class="btn btn-xs" aria-label="Go to slide {{ add $i 1 }}">{{ add $i 1 }}</a>
+        {{- end }}
+    </div>
+    {{- end }}
+</div>

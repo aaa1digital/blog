@@ -304,6 +304,31 @@ pre.chroma {
   margin-bottom: 1.5em;
 }
 
+/* Markdown slide decks — see layouts/shortcodes/slides.html
+   daisyUI's .carousel already hides its own scrollbar, so nothing to do there. */
+
+/* Typography gives figure/figcaption vertical margins, which would inset every
+   slide inside the carousel track. A plain `m-0` in the template can't undo it:
+   `.prose :where(figure)` has the same specificity but is emitted after the
+   utility layer, so it wins on order. The descendant selector here outranks it. */
+.slides figure,
+.slides figcaption {
+  margin: 0;
+}
+
+/* Slide content inherits the article's `.prose`, but typography only zeroes the
+   leading/trailing margin on `.prose`'s own direct children — these are nested
+   deeper, so the first heading would otherwise push itself down the slide. */
+.slides .slide-body > :first-child,
+.slides .slide-notes > :first-child {
+  margin-top: 0;
+}
+
+.slides .slide-body > :last-child,
+.slides .slide-notes > :last-child {
+  margin-bottom: 0;
+}
+
 /* Fix low-contrast Mermaid sequence diagram elements in dark mode */
 @media (prefers-color-scheme: dark) {
   .actor-line {
