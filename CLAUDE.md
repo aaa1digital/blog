@@ -45,6 +45,12 @@ The home page emits several custom feeds beyond HTML (configured in `hugo.toml`,
 
 `layouts/_default/baseof.html` is the shell (navbar/footer partials, max-w-xl main column). Mermaid diagrams are supported via a codeblock render hook (`layouts/_default/_markup/render-codeblock-mermaid.html`) and `static/js/mermaid.js` loaded on every page. Fathom analytics is injected in `head.html` only for production builds.
 
+### Slide decks
+
+`layouts/shortcodes/slides.html` renders a markdown slide deck inline in a post as a daisyUI carousel. Inside `{{< slides >}}…{{< /slides >}}`, `--- slide` on its own line starts a new slide and `--- notes` starts that slide's notes, which render as the carousel item's caption. Slide bodies go through `RenderString`, so they are full markdown (code fences and mermaid included). Navigation is pure anchors — no JavaScript — and wraps around at both ends; clicking a control lets the browser snap to the slide, which is accepted rather than scripted around.
+
+Two things fight this feature and are handled in `main.css`: Tailwind Typography emits `.prose :where(figure)` margins *after* the utility layer at equal specificity, so `m-0` in the template cannot win (hence the `.slides figure` reset), and nesting `prose` inside `not-prose` does not work — every prose rule carries a `:not(:where([class~="not-prose"] *))` guard — so slide content inherits the article's `.prose` and only the button rows carry `not-prose`.
+
 ### Search (Pagefind)
 
 The navbar has an expanding search field (`layouts/partials/navbar.html` + `static/js/search.js`, ⌘K/Ctrl+K shortcut) driven by Pagefind's JS API, lazy-loaded from `/pagefind/pagefind.js`. Only elements with `data-pagefind-body` (the `<article>` in `single.html`) are indexed. Result markup lives in `<template>` elements in the navbar partial — keep result classes there (not in JS strings) so Hugo build stats can see them for Tailwind.
