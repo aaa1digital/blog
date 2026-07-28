@@ -32,9 +32,10 @@
 <div class="slides my-10">
     {{- /* `flex` overrides daisyUI's `inline-flex`, which would otherwise pick up
            baseline leading and leave a pale band above and below the track.
-           `bg-base-200` matches the caption strip, so a slide with no notes shows
-           an empty caption band rather than a bare gap where it would have been. */ -}}
-    <div class="carousel flex w-full rounded-box border border-base-300 bg-base-200">
+           The track's background matches the caption strip (both are set from
+           `--slides-surface-alt` in main.css), so a slide with no notes shows an
+           empty caption band rather than a bare gap where it would have been. */ -}}
+    <div class="carousel flex w-full rounded-box border border-base-300">
         {{- range $i, $block := $blocks -}}
             {{- $parts := split $block "@@NOTES@@" -}}
             {{- $body := trim (index $parts 0) "\n" -}}
@@ -48,7 +49,7 @@
         <figure id="{{ $id }}-{{ $num }}" class="carousel-item w-full flex-col" aria-label="Slide {{ $num }} of {{ $n }}">
             {{- /* Square on phones, 16:9 from `sm` up — a 16:9 box at phone width is
                    only a couple of lines tall at this site's 24px root font. */ -}}
-            <div class="relative aspect-square w-full shrink-0 bg-base-100 sm:aspect-video">
+            <div class="slide-frame relative aspect-square w-full shrink-0 sm:aspect-video">
                 <div class="slide-body absolute inset-0 overflow-y-auto p-6 sm:p-10" tabindex="0">
                     {{ $.Page.RenderString (dict "display" "block") $body }}
                 </div>
@@ -57,14 +58,14 @@
                    never cover slide text. They stay inside the <figure> because that
                    is what lets each slide point at its own neighbours without JS. */ -}}
             {{- if gt $n 1 }}
-            <div class="not-prose flex w-full shrink-0 items-center justify-between gap-2 border-t border-base-300 bg-base-100 px-4 py-2">
+            <div class="slide-controls not-prose flex w-full shrink-0 items-center justify-between gap-2 border-t border-base-300 px-4 py-2">
                 <a href="#{{ $id }}-{{ $prev }}" class="btn btn-circle btn-sm" aria-label="Previous slide">❮</a>
                 <span class="text-sm text-base-content/50">{{ $num }} / {{ $n }}</span>
                 <a href="#{{ $id }}-{{ $next }}" class="btn btn-circle btn-sm" aria-label="Next slide">❯</a>
             </div>
             {{- end }}
             {{- with $notes }}
-            <figcaption class="slide-notes w-full grow border-t border-base-300 bg-base-200 px-6 py-4 text-sm text-base-content/70 sm:px-10">
+            <figcaption class="slide-notes w-full grow border-t border-base-300 px-6 py-4 text-sm text-base-content/70 sm:px-10">
                 {{ $.Page.RenderString (dict "display" "block") . }}
             </figcaption>
             {{- end }}
