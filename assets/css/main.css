@@ -307,6 +307,38 @@ pre.chroma {
 /* Markdown slide decks — see layouts/shortcodes/slides.html
    daisyUI's .carousel already hides its own scrollbar, so nothing to do there. */
 
+/* A deck should read as a lit panel sitting on the page, so its surfaces are a
+   step *lighter* than the page background rather than a daisyUI step — base-200
+   and base-300 go the other way (darker) in both Catppuccin themes. The slide
+   face is the lighter of the two; the caption strip and the track behind it sit
+   just under it, so notes still read as secondary. These are page background
+   (base-100) nudged towards white — 45%/22% in light, where there is room, and
+   only 7%/3.5% in dark, where the same step would wash the panel out. Written
+   out rather than color-mixed off `--color-base-100` because Lightning CSS
+   emits a plain `white` fallback for color-mix, which would mean white slides
+   on the dark theme; update these alongside a theme's base-100. */
+.slides {
+  --slides-surface: #f6f7fa;
+  --slides-surface-alt: #f3f4f7;
+}
+
+@media (prefers-color-scheme: dark) {
+  .slides {
+    --slides-surface: #333648;
+    --slides-surface-alt: #2c2f41;
+  }
+}
+
+.slides .slide-frame,
+.slides .slide-controls {
+  background-color: var(--slides-surface);
+}
+
+.slides .carousel,
+.slides .slide-notes {
+  background-color: var(--slides-surface-alt);
+}
+
 /* Typography gives figure/figcaption vertical margins, which would inset every
    slide inside the carousel track. A plain `m-0` in the template can't undo it:
    `.prose :where(figure)` has the same specificity but is emitted after the
