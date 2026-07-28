@@ -46,19 +46,25 @@
             {{- $prev := cond (eq $i 0) $n $i -}}
             {{- $next := cond (eq $i (sub $n 1)) 1 (add $i 2) -}}
         <figure id="{{ $id }}-{{ $num }}" class="carousel-item w-full flex-col" aria-label="Slide {{ $num }} of {{ $n }}">
-            <div class="relative aspect-video w-full shrink-0 bg-base-100">
-                <div class="slide-body absolute inset-0 overflow-y-auto p-8" tabindex="0">
+            {{- /* Square on phones, 16:9 from `sm` up — a 16:9 box at phone width is
+                   only a couple of lines tall at this site's 24px root font. */ -}}
+            <div class="relative aspect-square w-full shrink-0 bg-base-100 sm:aspect-video">
+                <div class="slide-body absolute inset-0 overflow-y-auto p-6 sm:p-10" tabindex="0">
                     {{ $.Page.RenderString (dict "display" "block") $body }}
                 </div>
-                {{- if gt $n 1 }}
-                <div class="not-prose absolute top-1/2 right-5 left-5 flex -translate-y-1/2 transform justify-between">
-                    <a href="#{{ $id }}-{{ $prev }}" class="btn btn-circle" aria-label="Previous slide">❮</a>
-                    <a href="#{{ $id }}-{{ $next }}" class="btn btn-circle" aria-label="Next slide">❯</a>
-                </div>
-                {{- end }}
             </div>
+            {{- /* Controls sit below the frame rather than floating over it, so they
+                   never cover slide text. They stay inside the <figure> because that
+                   is what lets each slide point at its own neighbours without JS. */ -}}
+            {{- if gt $n 1 }}
+            <div class="not-prose flex w-full shrink-0 items-center justify-between gap-2 border-t border-base-300 bg-base-100 px-4 py-2">
+                <a href="#{{ $id }}-{{ $prev }}" class="btn btn-circle btn-sm" aria-label="Previous slide">❮</a>
+                <span class="text-sm text-base-content/50">{{ $num }} / {{ $n }}</span>
+                <a href="#{{ $id }}-{{ $next }}" class="btn btn-circle btn-sm" aria-label="Next slide">❯</a>
+            </div>
+            {{- end }}
             {{- with $notes }}
-            <figcaption class="slide-notes w-full grow border-t border-base-300 bg-base-200 px-8 py-4 text-sm text-base-content/70">
+            <figcaption class="slide-notes w-full grow border-t border-base-300 bg-base-200 px-6 py-4 text-sm text-base-content/70 sm:px-10">
                 {{ $.Page.RenderString (dict "display" "block") . }}
             </figcaption>
             {{- end }}
