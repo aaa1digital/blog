@@ -2,7 +2,7 @@
 title: My Distraction-free Work Setup
 slug: my-distraction-free-work-setup
 summary: ''
-date: '2025-02-04T00:00:00+00:00'
+date: '2026-07-31T00:00:00+00:00'
 tags:
 - misc
 atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mrcks2mdiw2s"
