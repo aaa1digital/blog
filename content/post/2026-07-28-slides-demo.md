@@ -2,10 +2,10 @@
 title: Slides Demo
 slug: slides-demo
 summary: A scratch post for exercising the {{< slides >}} shortcode. Draft only.
-date: '2026-07-28T00:00:00+00:00'
-draft: true
+date: 2026-07-28T00:00:00+00:00
 tags:
-- meta
+  - meta
+draft: "true"
 ---
 
 This is the preamble. A paragraph or two of ordinary post prose runs before the
