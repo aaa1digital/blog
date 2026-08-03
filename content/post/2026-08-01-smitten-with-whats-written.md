@@ -7,11 +7,11 @@ tags:
   - ai
 atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3ms6gicquij2o"
 ---
-As much as I use AI every day I find its writing harder and harder to understand as the models advance. The code? It usually makes sense to me and I can follow its logic. But my brain goes foggy when I read the LLM's reply to me.
+As much as I use AI at work every day I find its writing harder and harder to understand. The code? It usually makes enough sense to me and I can follow its logic. But my brain goes foggy when I read the LLM's reply to me.
 
 The same thing happens to me when I read a blog post or article with the hallmarks of AI. It always starts with me wondering if I'm misunderstanding something in the article and then it clicks, "Oh, this is AI content."
 
-AI writing is a disaster. As much as I'm impressed with LLM coding abilities, writing and editing done by AI falls apart quickly. While LLMs can produce grammatically correct text, their writing does not stay on topic and they frequently invent phrases that sound correct but have have no real meaning.
+AI writing is a disaster. It falls apart so quickly. While LLMs can produce grammatically correct text, their writing does not stay on topic and they frequently invent phrases that sound correct but have have no real meaning.
 
 In spite of this, there is _so much_ AI writing out there now. It is exhausting.
 
@@ -21,7 +21,7 @@ On [The Curiosity Shop](https://overcast.fm/+AAjSw7MbTGI) Brené Brown proposes 
 > 
 > They are so smitten with the idea that they can hand off a work deliverable or anything that's well written…because that's new for them. *Like, all of a sudden, this is this beautifully crafted thing that I can turn into someone when for 40 or 50 years, I have not been able to make something basically perfect.*
 
-In a work context, Brown's idea really resonates with me. Writing is difficult. English grammar is hard enough! Never mind connecting ideas and creating a coherent argument in text. People publish AI content because it has the veneer of good grammar. Who needs [Strunk & White](https://en.wikipedia.org/wiki/The_Elements_of_Style) when you have an LLM!
+In a work context, Brown's idea resonates with me. Writing is difficult. English grammar is hard enough! Never mind connecting ideas and creating a coherent argument in text. People publish AI content because it has the veneer of good grammar. Who needs [Strunk & White](https://en.wikipedia.org/wiki/The_Elements_of_Style) when you have an LLM!
 
 I have long detested prescriptive rules for writing. I endured lectures on commas in English 101 and still don't know how to use a comma. I see rules and freeze. How can I write if there are all these rules to follow?!
 
