@@ -2,10 +2,10 @@
 title: Smitten with What's Written
 slug: smitten-with-whats-written
 summary: As much as I use AI every day I find its writing harder and harder to understand as the models advance. The code? It usually makes sense to me and I can follow its logic. But my brain goes foggy when I read the LLM's reply to me.
-date: 2026-08-01T00:00:00+00:00
+date: 2026-08-03T00:00:00+00:00
 tags:
   - ai
-atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3ms6gicquij2o"
+atUri: at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3ms6gicquij2o
 ---
 As much as I use AI at work every day I find its writing harder and harder to understand. The code? It usually makes enough sense to me and I can follow its logic. But my brain goes foggy when I read the LLM's reply to me.
 
