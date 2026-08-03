@@ -32,7 +32,6 @@ Ironically, Strunk & White is too relevant today:
 >Vigorous writing is concise. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts. This requires not that the writer make all his sentences short, or that he avoid all detail and treat his subjects only in outline, but that he make every word tell.
 
 [The Elements of Style](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm#Rule_13)
-
 ## I Want to Read Human Words
 
 It is almost cliché to say this today, but, I want to read human-written words. I really don't care how polished human writing is. _Especially_ in a work context. I want *human* thought process, rigour, taste, and decisions. I don't want writing that's been passed through an LLM and I absolutely don't want an LLM to generate writing.
