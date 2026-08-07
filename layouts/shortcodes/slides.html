@@ -72,11 +72,4 @@
         </figure>
         {{- end }}
     </div>
-    {{- if gt $n 1 }}
-    <div class="not-prose flex w-full flex-wrap justify-center gap-2 py-2">
-        {{- range $i, $block := $blocks }}
-        <a href="#{{ $id }}-{{ add $i 1 }}" class="btn btn-xs" aria-label="Go to slide {{ add $i 1 }}">{{ add $i 1 }}</a>
-        {{- end }}
-    </div>
-    {{- end }}
 </div>
