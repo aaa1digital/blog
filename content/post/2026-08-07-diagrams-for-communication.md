@@ -5,6 +5,7 @@ summary: How many ways are there to draw the same diagram? Lots! It turns out. H
 date: 2026-08-07T00:00:00+00:00
 tags:
   - tools
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3msis2pmlkc2q"
 ---
 How many ways are there to draw the same diagram? Lots! It turns out. The screenshot below shows image search results for "google oauth login diagram." Some of these diagrams are clear while others are cluttered and confusing.
 
