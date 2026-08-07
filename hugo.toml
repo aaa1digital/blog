@@ -21,6 +21,10 @@ tag = 'tags'
 [permalinks.term]
 tags = '/t/:slug/'
 
+[imaging]
+quality = 82
+resampleFilter = "Lanczos"
+
 [markup]
 [markup.highlight]
 codeFences = true

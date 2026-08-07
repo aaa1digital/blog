@@ -41,6 +41,12 @@ Theming: two daisyUI themes defined in `main.css` (Catppuccin Latte light / Macc
 
 The home page emits several custom feeds beyond HTML (configured in `hugo.toml`, templates in `layouts/`): RSS as `feed.xml`, JSON Feed as `feed.json`, plus `archive/index.json`, `photos/index.json`, `podcast.xml`, and `podcast.json`. When touching feed behavior, check both the `[outputFormats]` config and the matching `layouts/list.*` / `index.*` template.
 
+### Images
+
+Post images live in `assets/images/` (not `static/`), so Hugo can process them. `layouts/_default/_markup/render-image.html` is a render hook that converts every markdown image to WebP and emits a `srcset` at 576/864/1152px, capped at the original width so nothing is upscaled. Posts still reference them as `/images/foo.png`; the hook strips the leading slash and resolves the global resource. Anything it can't resolve or process (remote URLs, missing files) falls back to a plain `<img>` with the original destination. Quality lives in `[imaging]` in `hugo.toml`.
+
+New images go in `assets/images/` — a file added to `static/images/` is copied verbatim and skips the pipeline entirely. `static/images/about.pdf` stays in `static/` for that reason.
+
 ### Templates
 
 `layouts/_default/baseof.html` is the shell (navbar/footer partials, max-w-xl main column). Mermaid diagrams are supported via a codeblock render hook (`layouts/_default/_markup/render-codeblock-mermaid.html`) and `static/js/mermaid.js` loaded on every page. Fathom analytics is injected in `head.html` only for production builds.

@@ -1,0 +1,57 @@
+{{- /*
+  Converts markdown images to WebP with a responsive srcset.
+
+  Sources are resolved as a page resource first, then as a global resource in
+  assets/ (so `/images/foo.png` in a post finds `assets/images/foo.png`). Remote
+  URLs and anything that can't be resolved or processed fall through to a plain
+  <img>, matching the embedded hook.
+
+  Widths are capped at the original so nothing is upscaled; the sizes attribute
+  matches the max-w-xl (36rem) article column in baseof.html.
+*/ -}}
+{{- $widths := slice 576 864 1152 -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $img := "" -}}
+{{- if not $u.IsAbs -}}
+  {{- with .Page.Resources.GetMatch $u.Path -}}
+    {{- $img = . -}}
+  {{- else -}}
+    {{- with resources.Get (strings.TrimPrefix "/" $u.Path) -}}
+      {{- $img = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $img (reflect.IsImageResourceProcessable $img) -}}
+  {{- $max := index $widths (sub (len $widths) 1) -}}
+  {{- $targets := slice (cond (lt $img.Width $max) $img.Width $max) -}}
+  {{- range $widths -}}
+    {{- if lt . $img.Width -}}
+      {{- $targets = $targets | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $targets = $targets | uniq | sort -}}
+  {{- $variants := slice -}}
+  {{- range $targets -}}
+    {{- $variants = $variants | append ($img.Process (printf "resize %dx webp" .)) -}}
+  {{- end -}}
+  {{- $fallback := index $variants (sub (len $variants) 1) -}}
+  {{- $srcset := slice -}}
+  {{- range $variants -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" .RelPermalink .Width) -}}
+  {{- end -}}
+  <img
+    src="{{ $fallback.RelPermalink }}"
+    {{ with $srcset }}srcset="{{ delimit . ", " }}" sizes="(max-width: 36rem) 100vw, 36rem"{{ end }}
+    width="{{ $fallback.Width }}"
+    height="{{ $fallback.Height }}"
+    loading="lazy"
+    decoding="async"
+    {{- with .PlainText }} alt="{{ . }}"{{ end -}}
+    {{- with .Title }} title="{{ . }}"{{ end -}}
+  >
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}"
+    {{- with .PlainText }} alt="{{ . }}"{{ end -}}
+    {{- with .Title }} title="{{ . }}"{{ end -}}
+  >
+{{- end -}}
