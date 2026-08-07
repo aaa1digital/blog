@@ -1,10 +1,10 @@
 ---
-title: Diagrams for Communication
-slug: diagrams-for-communication
-summary:
+title: Technical Diagrams for Communication
+slug: technical-diagrams-for-communication
+summary: How many ways are there to draw the same diagram? Lots! It turns out. Here are a few tools for drawing effective technical diagrams.
 date: 2026-08-07T00:00:00+00:00
 tags:
-  - diagrams
+  - tools
 ---
 How many ways are there to draw the same diagram? Lots! It turns out. The screenshot below shows image search results for "google oauth login diagram." Some of these diagrams are clear while others are cluttered and confusing.
 
