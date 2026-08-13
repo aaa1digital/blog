@@ -1,5 +1,5 @@
 ---
-title: "Tenets of Storytelling: How to Write a Technical Document"
+title: "Tenets of Storytelling: How to Write a Technical Proposal"
 slug: tenets-of-storytelling-how-to-write-a-technical-document
 summary: Vonnegut's tenets can teach us something about technical writing, especially these days when an LLM can generate a seemingly polished technical document in seconds.
 date: 2026-08-13T00:00:00+00:00
