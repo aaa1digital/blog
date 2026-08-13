@@ -5,8 +5,7 @@ summary: Vonnegut's tenets can teach us something about technical writing, espec
 date: 2026-08-13T00:00:00+00:00
 tags:
   - writing
-atUri:
----
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3msy2zsturs2x"
 Sophie Alpert recently posted her internal policy on the [acceptable use of AI for writing technical documents](https://sophiebits.com/2026/06/25/there-are-no-lossless-transformations-of-natural-language-text), which included this line:
 
 > **More time should be spent authoring a document than consuming it.** 
