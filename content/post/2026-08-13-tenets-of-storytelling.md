@@ -23,9 +23,9 @@ I'm sure Vonnegut would loath being a technical writer and despise being quoted 
 
 Nonetheless, here are Vonnegut's eight tenets rewritten by yours truly as tenets for writing technical proposals. Unsurprisingly, some of these tenets work, word-for-word.
 
-1. Use your colleagues time wisely. They will thank you for it.
+1. Use your colleagues' time wisely. They will thank you for it.
 2. Give your audience at least one thing to be excited about.
-3. Every character component should do something useful, even if only to write a log.
+3. Every component should do something useful, even if only to write a log.
 4. Every sentence must do one of two things — reveal details or propose action.
 5. Start as close to the solution as possible.
 6. Be a Sadist. No matter how much you or your team love a feature, show its faults so you can make good decisions.
