@@ -30,6 +30,4 @@ But it's still probable. And only mostly productive. But rarely meaningful.
 
 Saying that an LLM writes is as accurate as saying a lawn mower gardens, an airplane vacations, or a [microwave is a chef](https://www.colincornaby.me/2025/08/in-the-future-all-food-will-be-cooked-in-a-microwave-and-if-you-cant-deal-with-that-then-you-need-to-get-out-of-the-kitchen/).[^1]
 
----
-
-[^1]: Ha! Oh dear. I wanted to write the word "cooks" here but I can't. Is there another word for "cooks with great culinary skill" in english? Perhaps language is changing and LLMs do, in fact, "write" with the same skill that a microwave cooks.
+[^1]: Ha! Oh dear. I wanted to write the word "cooks" here but I can't. Is there another word for "cooks with great culinary skill" in English? Perhaps language is changing and LLMs do, in fact, "write" with the same skill that a microwave cooks.
