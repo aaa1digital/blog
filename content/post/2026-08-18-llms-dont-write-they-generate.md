@@ -22,7 +22,7 @@ LLMs don't reflect on meaning, consider their audience, and convey thoughts with
 
 LLMs generate a probable output to the input. That's all.
 
-AI companies don't value writing because they've never thought about writing. AI companies value the likelihood that the machine's output would produce a useful output. Not a _meaningful_ output. 
+AI companies don't value writing because they've never thought about writing. AI companies value the likelihood that the machine produces useful output. Not a _meaningful_ output. 
 
 LLMs have gotten really good at generating probable outputs that are productive. 
 
