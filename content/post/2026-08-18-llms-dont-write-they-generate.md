@@ -16,7 +16,7 @@ These machines don't write.
 
 [They generate text.](https://buttondown.com/maiht3k/archive/how-to-talk-about-ai-without-adding-to-the/)
 
-Writers write. Machines generate. LLMs can watermark text without affecting the quality of the output because they aren't benchmarked on the usefulness of their output rather than the meaning of the text.
+Writers write. Machines generate. LLMs can watermark text without affecting the quality of the output because they are benchmarked on the usefulness of their output rather than the meaning of the text.
 
 LLMs don't reflect on meaning, consider their audience, and convey thoughts with care.
 
