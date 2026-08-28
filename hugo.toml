@@ -10,6 +10,7 @@ pagerSize = 10
 
 [params]
 description = 'A dev blog by Cassia'
+author_name = 'Cassia'
 
 [permalinks]
 [permalinks.page]
