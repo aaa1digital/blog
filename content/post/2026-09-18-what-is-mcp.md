@@ -1,12 +1,12 @@
 ---
-title: "What is MCP: A No Bullshit Explainer"
+title: "What is MCP: A No Bull Explainer"
 slug: what-is-mcp
 summary:
 date: 2026-09-18T00:00:00+00:00
 tags:
   - ai
   - mcp
-atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mvsgenptry25"
+atUri: at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mvsgenptry25
 ---
 Model Context Protocol (MCP) is a way for AI Agents to connect to an external application (usually on the internet) to gather information and perform tasks.
 
@@ -53,7 +53,7 @@ sequenceDiagram
 
 ## Misconceptions About MCP
 ### MCP No Longer Recommends Server Sent Events
-This confusion comes from the semantics of "Streamable HTTP" vs SSE (Server Sent Events). The SSE spec used to require SSE or stdio. The original specification in 2024 required an SSE endpoint and a separate `/messages` endpoint. 
+This confusion comes from the semantics of "Streamable HTTP" vs SSE (Server Sent Events). The MCP spec used to require SSE for remote connections and std IO when the MCP was on the same host as the agent. The original specification in 2024 required an SSE endpoint and a separate `/messages` endpoint. 
 
 In the current spec, MCP requires one endpoint with an optional upgrade to SSE. The wording is confusing here because the spec references [Streamable HTTP](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http) under "Transports" and states that this is a replacement for HTTP+SSE. These statements are accurate, but once you read the spec, you realize that the only way to implement Streamable HTTP is by using server-sent events.
 ### MCP Is Just an API
