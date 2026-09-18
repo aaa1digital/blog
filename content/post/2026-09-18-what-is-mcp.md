@@ -21,7 +21,7 @@ Model context protocol is a standard that uses existing technologies. The standa
 
 HTTP is a transport protocol that defines how two applications connect and communicate over the internet.
 
-MCP is a semantics protocol defines how LLM-based software can perform actions in another application. MCP connections are often transmitted over HTTP using POST requests.
+MCP is a semantics protocol that defines how LLM-based software can perform actions in another application. MCP connections are often transmitted over HTTP using POST requests.
 ## The Simplest MCP Connector
 1. An HTTP endpoint that responds to POST with JSON-RPC in the content type, and GET that returns 405 Method Not Allowed. The GET endpoint can be used for an event stream, but we're focusing on simplicity here.
 2. The POST body is a JSON-RPC request object and the server replies synchronously with a single JSON-RPC response object.
