@@ -25,13 +25,14 @@ MCP is a semantics protocol defines how LLM-based software can perform actions i
 ## The Simplest MCP Connector
 1. An HTTP endpoint that responds to POST with JSON-RPC in the content type, and GET that returns 405 Method Not Allowed. The GET endpoint can be used for an event stream, but we're focusing on simplicity here.
 2. The POST body is a JSON-RPC request object and the server replies synchronously with a single JSON-RPC response object.
-3. The first exchange is `initialize`: and the client sends `id`, `method: "initialize"`, `protocolVersion`, `capabilities`, `clientInfo`.
+3. The client sends `id`, `method: "initialize"`, `protocolVersion`, `capabilities`, and `clientInfo`.
 4. The server responds with `protocolVersion`, `capabilities`, `serverInfo`.
 5. The client then POSTs `notifications/initialized`and the server replies `202 Accepted` with empty body.
 6. Tada! We have a connection!
-7. The AI Agent POSTs `tools/list` / `tools/call` with an `id` and the server responds with an `id` that matches request `id`.
-8. The AI Agent uses the `id` to keep track of which response belongs to which request. We're doing HTTP here, so the ID is superfluous, it is essential if you add an HTTP stream that can respond to multiple calls.
-9. Errors: JSON-RPC error object (`code`/`message`) in place of `result`, still plain POST/JSON, no special HTTP status needed beyond 200.
+7. The AI Agent POSTs `tools/list` to fetch tools or `tools/call` with an `id`.
+8. The server always responds with an `id` that matches request `id`.
+9. The AI Agent uses the `id` to keep track of which response belongs to which request. We're doing HTTP here, so the ID is superfluous, it is essential if you add an HTTP stream that can respond to multiple calls.
+10. Errors: JSON-RPC error object (`code`/`message`) in place of `result`, still plain POST/JSON, no special HTTP status needed beyond 200.
 
 ### NEW!
 MCP sessions are now stateless. Are you managing `Mcp-Session-Id`? No need!
