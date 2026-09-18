@@ -17,7 +17,7 @@ I have read so many descriptions of AI tools that are riddled with jargon. "MCP 
 
 Blah blah blah.
 
-Let's start with busting a myth: model context protocol defines semantics after a connection is established. HTTP, and other protocols like it, define connections and transport standards.
+Model context protocol is a standard that uses existing technologies. The standard is new. The technologies are not.
 
 HTTP is a transport protocol that defines how two applications connect and communicate over the internet.
 
