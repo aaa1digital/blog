@@ -28,7 +28,7 @@ I write this blog as an artifact of my thoughts about the software industry. Sim
 I use today's AI tools to research ideas, validate my assumptions, and fact-check my work. More on this later.
 
 ### When Writing Generates Code
-I write to AI agents in the form of chat interfaces, documents, and structured prompts. In order to generate code, I use all the tools available to me:
+I write to AI agents in the form of chat interfaces, documents, and structured prompts to generate code. I use all the tools available to me:
 - Type out my chat prompts by hand.
 - Dictate through a voice-to-text model.
 - Dictate through a voice-to-text model that is passed through an LLM to generate a structured output.
