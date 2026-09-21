@@ -15,7 +15,7 @@ Probably not.
 
 I don't doubt your skills and knowledge as a developer. Software deployments are so complex, even small companies have teams dedicated to managing deployment and uptime.
 
-Self-hosting something--anything--can teach you a lot about how software runs on the web. Knowledge that is essential to being an [excellent engineer](excellent-engineers/).
+Self-hosting something--anything--can teach you a lot about how software runs on the web. Knowledge that is essential to being an [excellent engineer](/excellent-engineers/).
 
 While your company might deploy with Kubernetes triggered by your git workflow, the fundamentals of how software runs on a computer aren't that different between a small self-hosted VPS and a k8s deployment.
 ## What Should You Self Host?
