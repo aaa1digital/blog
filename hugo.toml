@@ -9,8 +9,8 @@ pluralizeListTitles = false
 pagerSize = 10
 
 [params]
-description = 'A dev blog by Cassia'
-author_name = 'Cassia'
+description = 'Engineering Culture | Cassia Scheffer'
+author_name = 'Cassia Scheffer'
 
 [permalinks]
 [permalinks.page]
