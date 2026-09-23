@@ -28,6 +28,14 @@ Plain and short do not mean casual or abrupt. Cut words that add nothing, but ke
 
 Two habits protect the reader here. First, match the register the reader expects: a company-wide announcement stays professional, while a quick note to one teammate can relax. Second, write complete sentences. A fragment like "Questions?" saves two words, but it reads as terse and can shift the tone of an otherwise professional message. Write "Reach out if you have any questions" instead.
 
+## 0. Clarify Vague Pronoun references
+
+Make it clear what a pronoun is referring to. T
+
+| Write | Not |
+|---|---|
+| One function performs all the actions. | One thing does it all. |
+
 ## 1. Use active voice
 
 Make the actor the subject. Passive voice hides who does what.
@@ -180,10 +188,10 @@ These extra rules matter most in developer-facing docs — READMEs, API referenc
 
 **State requirements with must / should / may.** In specs and reference docs, these words carry precise meaning:
 
-- **must** — required
-- **must not** — prohibited
-- **should** — recommended, not required
-- **may** — optional
+- **must**: required
+- **must not**: prohibited
+- **should**: recommended, not required
+- **may**: optional
 
 Avoid "shall." It blurs the line between an obligation and a prediction.
 
