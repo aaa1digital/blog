@@ -98,6 +98,10 @@ weight = 20
 name = 'Privacy'
 url = '/privacy/'
 weight = 10
+[[menus.footer]]
+name = 'Uses'
+url = '/uses/'
+weight = 20
 
 [build]
 [build.buildStats]
