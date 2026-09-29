@@ -48,4 +48,8 @@ rsync -avz --delete --progress --stats \
   "${SOURCE_DIR}" \
   "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}"
 
+# --- Publish to Standard Site ---
+section "→ Standard Site"
+npm run at-proto
+
 ok "Deployed! 🚀"

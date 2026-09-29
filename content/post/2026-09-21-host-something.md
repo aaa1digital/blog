@@ -6,6 +6,7 @@ date: 2026-09-21T00:00:00+00:00
 tags:
   - self-hosting
   - career-growth
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mwo4ekbu3626"
 ---
 If you write software for your job, you probably write software that runs "in the cloud" somewhere that users access it over the internet.
 

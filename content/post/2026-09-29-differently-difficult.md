@@ -6,6 +6,7 @@ date: 2026-09-29T00:00:00+00:00
 tags:
   - ai
   - career-growth
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mwo4ejphzo2b"
 ---
 
 In [AI Didn’t Make Programming Easier. It Just Made It Differently Difficult](https://cacm.acm.org/opinion/ai-didnt-make-programming-easier-it-just-made-it-differently-difficult/), Jeremy Osborn writes:

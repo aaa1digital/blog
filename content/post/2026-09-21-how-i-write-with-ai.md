@@ -6,6 +6,7 @@ date: 2026-09-21T00:00:00+00:00
 tags:
   - ai
   - writing
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mwo4ek6ter26"
 ---
 I use AI when I write for work.
 
