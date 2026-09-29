@@ -26,6 +26,10 @@ fail() {
   echo -e "${RED}✘${RESET} $1" >&2
 }
 
+# --- Inject atUri ---
+section "→ Inject atUri"
+npm run at-proto inject
+
 # --- Git ---
 section "→ Git"
 git add --all
@@ -49,7 +53,7 @@ rsync -avz --delete --progress --stats \
   "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}"
 
 # --- Publish to Standard Site ---
-section "→ Standard Site"
-npm run at-proto
+section "→ Publish Standard Site"
+npm run at-proto publish
 
 ok "Deployed! 🚀"
