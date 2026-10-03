@@ -91,8 +91,8 @@ html {
   prefersdark: true;
   color-scheme: dark;
 
-  --color-base-100: #111111;
-  --color-base-200: #202020;
+  --color-base-100: #272727;
+  --color-base-200: #2b2b2b;
   --color-base-300: #303030;
   --color-base-content: #f6f4e8;
   --color-primary: #ffe600;
@@ -101,7 +101,7 @@ html {
   --color-secondary-content: #111111;
   --color-accent: #ff63b8;
   --color-accent-content: #111111;
-  --color-neutral: #252525;
+  --color-neutral: #303030;
   --color-neutral-content: #f6f4e8;
   --color-info: #00e5ef;
   --color-info-content: #111111;
@@ -162,8 +162,8 @@ code, kbd, pre, samp {
     --color-focus: #00e5ef;
     --color-selection: #ff63b8;
     --color-selection-content: #111111;
-    --code-surface: #1c1c1c;
-    --code-highlight: #36311a;
+    --code-surface: #303030;
+    --code-highlight: #2b2b2b;
     --code-text: #f6f4e8;
     --syntax-name: #ffb454;
     --syntax-keyword: #ff63b8;
@@ -177,8 +177,8 @@ code, kbd, pre, samp {
     --syntax-muted: #b8b5a5;
     --code-deleted: #45242b;
     --code-inserted: #26351a;
-    --slides-surface: #252525;
-    --slides-surface-alt: #202020;
+    --slides-surface: #303030;
+    --slides-surface-alt: #2b2b2b;
   }
 }
 
