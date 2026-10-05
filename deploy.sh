@@ -43,7 +43,7 @@ hugo
 # --- Deploy ---
 section "→ Deploy"
 
-if ! ssh -q -o BatchMode=yes -o ConnectTimeout=5 "${REMOTE_USER}@${REMOTE_HOST}" exit; then
+if ! ssh -q -o BatchMode=yes -o ConnectTimeout=5 -vvv "${REMOTE_USER}@${REMOTE_HOST}" exit; then
   fail "SSH connection failed. Unlock your 1Password SSH key."
   exit 1
 fi
