@@ -1,0 +1,28 @@
+{{- $title := .Title -}}
+{{- if eq .Kind "taxonomy" -}}
+  {{- $title = .Data.Plural -}}
+{{- else if eq .Kind "term" -}}
+  {{- $title = .Data.Term -}}
+{{- end -}}
+{{- $description := "" -}}
+{{- if .Description -}}
+  {{- $description = .Description -}}
+{{- else if .Params.summary -}}
+  {{- $description = .Params.summary | plainify | htmlUnescape -}}
+{{- else -}}
+  {{- if .IsHome -}}
+    {{- $description = .Site.Params.description -}}
+  {{- else -}}
+    {{- with .Plain -}}
+      {{- $plain := . | htmlUnescape | strings.TrimSpace -}}
+      {{- with findRE `(?s)^.{1,160}(?:\s|$)` $plain 1 -}}
+        {{- $description = index . 0 | strings.TrimSpace -}}
+      {{- else -}}
+        {{- $description = substr $plain 0 160 -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $description = $title -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "title" $title "description" $description "url" .Permalink) -}}

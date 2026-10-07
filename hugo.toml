@@ -5,6 +5,18 @@ rssLimit = 25
 enableRobotsTXT = true
 pluralizeListTitles = false
 
+[frontmatter]
+lastmod = ['lastmod', 'modified', 'date', 'publishdate', 'pubdate', 'published']
+
+[related]
+includeNewer = true
+threshold = 80
+toLower = false
+
+[[related.indices]]
+name = 'tags'
+weight = 100
+
 [pagination]
 
 pagerSize = 10
@@ -113,6 +125,11 @@ weight = 10
 name = 'Subscribe'
 url = '/subscribe/'
 weight = 20
+
+[[menus.main]]
+name = 'tags'
+pageRef = '/tags'
+weight = 30
 
 [[menus.footer]]
 name = 'Privacy'

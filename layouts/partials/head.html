@@ -1,8 +1,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}{{ end }}">
+{{ $metadata := partial "metadata.html" . }}
+{{ $image := partialCached "social-image.html" (dict "page" . "title" $metadata.title) .RelPermalink }}
+<meta name="description" content="{{ $metadata.description }}">
 <link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ $metadata.title }}">
+<meta property="og:description" content="{{ $metadata.description }}">
+<meta property="og:url" content="{{ $metadata.url }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:type" content="{{ if and .IsPage (eq .Type "post") }}article{{ else }}website{{ end }}">
+<meta property="og:image" content="{{ $image.Permalink }}">
+<meta property="og:image:width" content="{{ $image.Width }}">
+<meta property="og:image:height" content="{{ $image.Height }}">
+<meta property="og:image:alt" content="{{ $metadata.title }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $metadata.title }}">
+<meta name="twitter:description" content="{{ $metadata.description }}">
+<meta name="twitter:image" content="{{ $image.Permalink }}">
+<meta name="twitter:image:alt" content="{{ $metadata.title }}">
+{{ partial "structured-data.html" (dict "page" . "metadata" $metadata) }}
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
