@@ -142,7 +142,7 @@ url = '/ai/'
 weight = 30
 
 [[menus.footer]]
-name = 'tags'
+name = 'Topics'
 pageRef = '/tags'
 weight = 40
 
