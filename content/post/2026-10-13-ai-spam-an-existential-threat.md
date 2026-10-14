@@ -5,6 +5,7 @@ summary: The Globe and Mail really got this article backwards. Perhaps AI spam i
 date: 2026-10-13T00:00:00+00:00
 tags:
   - ai
+atUri: "at://did:plc:zxe32ewap4um43mnonba4fyx/site.standard.document/3mxudggcriu2y"
 ---
 The Globe and Mail really got this article backwards. Perhaps AI spam is the real existential threat to humanity. Highlights my own to point out the bonkers state of reporting on AI. 
 
