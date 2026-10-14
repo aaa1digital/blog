@@ -5,6 +5,18 @@ rssLimit = 25
 enableRobotsTXT = true
 pluralizeListTitles = false
 
+[frontmatter]
+lastmod = ['lastmod', 'modified', 'date', 'publishdate', 'pubdate', 'published']
+
+[related]
+includeNewer = true
+threshold = 80
+toLower = false
+
+[[related.indices]]
+name = 'tags'
+weight = 100
+
 [pagination]
 
 pagerSize = 10
@@ -128,6 +140,11 @@ weight = 20
 name = 'AI'
 url = '/ai/'
 weight = 30
+
+[[menus.footer]]
+name = 'Topics'
+pageRef = '/tags'
+weight = 40
 
 [build]
 

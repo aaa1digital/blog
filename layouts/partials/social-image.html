@@ -1,0 +1,15 @@
+{{- $background := resources.Get "social/background.png" -}}
+{{- $font := resources.Get "social/SourceSans3-Semibold.ttf" -}}
+{{- $page := .page -}}
+{{- $size := 64 -}}
+{{- if gt (strings.RuneCount .title) 90 -}}
+  {{- $size = 52 -}}
+{{- end -}}
+{{- $title := $background.Crop "1056x400 BottomRight" -}}
+{{- $title = $title.Filter (images.Text .title (dict "font" $font "color" "#4c4f69" "size" $size "linespacing" 16 "x" 0 "y" 0)) -}}
+{{- $card := $background.Filter (images.Overlay $title 72 110) -}}
+{{- with $page.Site.Params.author_name -}}
+  {{- $card = $card.Filter (images.Text . (dict "font" $font "color" "#4c4f69" "size" 32 "x" 72 "y" 524)) -}}
+{{- end -}}
+{{- $card = $card.Filter (images.Text $page.Site.Title (dict "font" $font "color" "#6c6f85" "size" 24 "x" 72 "y" 572)) -}}
+{{- return (resources.Copy (printf "social/%s.png" (crypto.MD5 $page.RelPermalink)) $card | fingerprint) -}}
