@@ -59,6 +59,9 @@ tabWidth = 4
 [markup.goldmark.renderer]
 unsafe = true
 
+[markup.goldmark.extensions.extras.mark]
+enable = true
+
 [mediaTypes]
 
 [mediaTypes."application/json"]
