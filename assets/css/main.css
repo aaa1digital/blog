@@ -284,8 +284,8 @@ pre.chroma {
 /* Whitespace */
 .chroma .w { color: var(--ctp-surface2) !important; }
 
-/* Pagefind excerpt highlights in the nav search dropdown */
-#search-results mark {
+/* highlights */
+mark {
   background-color: color-mix(in srgb, var(--ctp-yellow) 30%, transparent);
   color: inherit;
   border-radius: 0.125rem;
