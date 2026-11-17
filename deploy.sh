@@ -2,58 +2,68 @@
 
 set -euo pipefail
 
-REMOTE_USER="my_webapp"
-REMOTE_HOST="enumerator-dev.apps.marketstand.ca"
-REMOTE_PATH="~/www"
-SOURCE_DIR="public/"
+dry_run=
+if [[ $# == 1 && $1 == --dry-run ]]; then
+  dry_run=--dry-run
+elif [[ $# != 0 ]]; then
+  printf 'Usage: %s [--dry-run]\n' "$0" >&2
+  exit 2
+fi
 
-GREEN="\033[32m"
-YELLOW="\033[33m"
-CYAN="\033[36m"
-RED="\033[31m"
-RESET="\033[0m"
-BOLD="\033[1m"
+DEPLOY_HOST="${DEPLOY_HOST:-a1digital.ca}"
+DEPLOY_USER="${DEPLOY_USER:-my_webapp__2}"
+DEPLOY_PORT="${DEPLOY_PORT:-22}"
+if [[ ! "$DEPLOY_HOST" =~ ^[a-zA-Z0-9_.-]+$ || ! "$DEPLOY_USER" =~ ^[a-zA-Z0-9_.-]+$ || ! "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ ]] ||
+  (( 10#$DEPLOY_PORT < 1 || 10#$DEPLOY_PORT > 65535 )); then
+  printf 'Set a valid SFTP hostname, username, and port.\n' >&2
+  exit 2
+fi
 
-section() {
-  echo -e "${CYAN}${BOLD}$1${RESET}"
-}
-
-ok() {
-  echo -e "${GREEN}✔${RESET} $1"
-}
-
-fail() {
-  echo -e "${RED}✘${RESET} $1" >&2
-}
-
-# --- Inject atUri ---
-section "→ Inject atUri"
-npm run at-proto inject
-
-# --- Git ---
-section "→ Git"
-git add --all
-git commit -m 'deploy' || true
-git push
-
-# --- Build ---
-section "→ Build"
-hugo
-
-# --- Deploy ---
-section "→ Deploy"
-
-if ! ssh -q -o BatchMode=yes -o ConnectTimeout=5 -vvv "${REMOTE_USER}@${REMOTE_HOST}" exit; then
-  fail "SSH connection failed. Unlock your 1Password SSH key."
+if ! command -v lftp >/dev/null; then
+  printf 'Install the lftp client first (brew install lftp on macOS).\n' >&2
   exit 1
 fi
 
-rsync -avz --delete --progress --stats \
-  "${SOURCE_DIR}" \
-  "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}"
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+if [[ ! -x ./node_modules/.bin/pagefind ]]; then
+  printf 'Install the build dependencies with npm ci first.\n' >&2
+  exit 1
+fi
 
-# --- Publish to Standard Site ---
-section "→ Publish Standard Site"
-npm run at-proto publish
+build_dir="$(mktemp -d "${TMPDIR:-/tmp}/a1digital-deploy.XXXXXX")"
+trap 'rm -rf -- "$build_dir"' EXIT
 
-ok "Deployed! 🚀"
+hugo --environment production --destination "$build_dir"
+./node_modules/.bin/pagefind --site "$build_dir"
+test -s "$build_dir/index.html"
+test -s "$build_dir/pagefind/pagefind.js"
+
+password="${LFTP_PASSWORD:-}"
+if [[ -z "$password" ]]; then
+  if ! read -r -s -p "SFTP password for $DEPLOY_USER@$DEPLOY_HOST: " password </dev/tty; then
+    printf '\nRun from a terminal or supply LFTP_PASSWORD securely.\n' >&2
+    exit 1
+  fi
+  printf '\n'
+fi
+
+# The My Webapp SFTP account sees its document root as /www.
+(
+  cd -- "$build_dir"
+  LFTP_PASSWORD="$password" lftp --norc <<LFTP
+set cmd:fail-exit yes
+set net:max-retries 1
+set net:timeout 15
+set sftp:connect-program "ssh -a -x -o StrictHostKeyChecking=yes -o PubkeyAuthentication=no -o ConnectTimeout=5"
+open --env-password --user "$DEPLOY_USER" -p "$DEPLOY_PORT" "sftp://$DEPLOY_HOST"
+cd /www
+mirror --reverse --delete --no-perms --upload-older --verbose $dry_run . .
+bye
+LFTP
+)
+
+if [[ -n "$dry_run" ]]; then
+  printf 'Dry run complete.\n'
+else
+  printf 'Deployed files for https://a1digital.ca/.\n'
+fi
