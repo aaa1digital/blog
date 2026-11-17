@@ -1,27 +1,23 @@
 {{ define "main" }}
 
-{{ $paginator := .Paginate (where .Site.RegularPages "Type" "post") }}
+{{ $posts := where .Site.RegularPages "Type" "post" }}
+{{ $paginator := .Paginate $posts }}
 
 {{ if not $paginator.HasPrev }}
-{{ $featured := first 3 (where (where .Site.RegularPages "Type" "post") ".Params.featured" true) }}
+{{ $featured := first 3 (where $posts ".Params.featured" true) }}
 {{ if $featured }}
-<section class="mb-8 sm:mb-10">
-    <h2 class="mb-3 text-base font-bold uppercase tracking-wider text-base-content/50">Featured</h2>
-    <div class="border border-base-content/15 rounded-box">
-    {{ range $featured }}
-    <a href="{{ .RelPermalink }}" class="block py-6 px-6 border-b border-base-content/10 last:border-b-0 hover:bg-base-200 transition-colors">
-        <div class="flex flex-col gap-2">
-            <div class="text-sm text-base-content/50">
-                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-            </div>
-            <h3 class="text-2xl font-bold">{{ .Title }}</h3>
-            {{ with .Params.summary }}
-                <p class="text-base-content/70 mt-1">{{ . }}</p>
-            {{ end }}
-        </div>
-    </a>
-    {{ end }}
-    </div>
+<section class="featured-posts mb-10 bg-base-200 px-4 py-4 sm:mb-12 sm:px-6 sm:py-5" aria-labelledby="featured-posts-heading">
+    <h2 id="featured-posts-heading" class="text-sm leading-tight font-bold">Featured posts</h2>
+    <ul class="featured-posts-list mt-3 grid sm:grid-cols-3">
+        {{ range $featured }}
+        <li class="min-w-0 py-3 first:pt-0 last:pb-0 sm:px-4 sm:py-0 sm:first:pl-0 sm:last:pr-0">
+            <h3 class="text-base leading-tight font-bold wrap-anywhere">
+                <a class="post-title-link text-base-content" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h3>
+            <time class="mt-1 block text-xs text-base-content/70" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        </li>
+        {{ end }}
+    </ul>
 </section>
 {{ end }}
 {{ end }}

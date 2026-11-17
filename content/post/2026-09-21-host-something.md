@@ -3,6 +3,7 @@ title: If You Make Software, You Should Self-Host Something
 slug: self-host-something
 summary: Self-hosting can teach you a lot about how software runs on the web. Knowledge that is essential to being an excellent engineer.
 date: 2026-09-21T00:00:00+00:00
+featured: true
 tags:
   - self-hosting
   - career-growth

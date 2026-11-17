@@ -124,11 +124,6 @@ name = 'About'
 url = '/about/'
 weight = 10
 
-[[menus.main]]
-name = 'Subscribe'
-url = '/subscribe/'
-weight = 20
-
 [[menus.footer]]
 name = 'Privacy'
 url = '/privacy/'
@@ -148,6 +143,11 @@ weight = 30
 name = 'Topics'
 pageRef = '/tags'
 weight = 40
+
+[[menus.footer]]
+name = 'RSS'
+url = '/feed.xml'
+weight = 50
 
 [build]
 
