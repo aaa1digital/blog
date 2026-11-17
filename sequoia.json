@@ -1,6 +1,6 @@
 {
   "$schema": "https://tangled.org/stevedylan.dev/sequoia/raw/main/sequoia.schema.json",
-  "siteUrl": "https://enumerator.dev",
+  "siteUrl": "https://a1digital.ca",
   "contentDir": "./content/",
   "publicDir": "./static",
   "outputDir": "./public",
