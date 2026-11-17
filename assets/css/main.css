@@ -55,10 +55,10 @@ html {
   font-size: 24px;
 }
 
-/* Cyberpunk's yellow, pink, cyan and violet, with accessible text variants.
+/* Yellow Pages: warm brand yellow with accessible text variants.
    Keep the existing daisyUI sizing and radii; only the palette changes. */
 @plugin "daisyui/theme" {
-  name: "cyberpunk-light";
+  name: "yellow-pages-light";
   default: true;
   prefersdark: false;
   color-scheme: light;
@@ -86,7 +86,7 @@ html {
 }
 
 @plugin "daisyui/theme" {
-  name: "cyberpunk-dark";
+  name: "yellow-pages-dark";
   default: false;
   prefersdark: true;
   color-scheme: dark;
@@ -325,7 +325,7 @@ pre.chroma {
   color: var(--code-text) !important;
 }
 
-/* Chroma syntax highlighting — Cyberpunk light / dark */
+/* Chroma syntax highlighting — Yellow Pages light / dark */
 
 /* Error */
 .chroma .err { color: var(--syntax-error) !important; }
