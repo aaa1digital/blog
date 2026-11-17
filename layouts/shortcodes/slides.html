@@ -47,8 +47,7 @@
             {{- $prev := cond (eq $i 0) $n $i -}}
             {{- $next := cond (eq $i (sub $n 1)) 1 (add $i 2) -}}
         <figure id="{{ $id }}-{{ $num }}" class="carousel-item w-full flex-col" aria-label="Slide {{ $num }} of {{ $n }}">
-            {{- /* Square on phones, 16:9 from `sm` up — a 16:9 box at phone width is
-                   only a couple of lines tall at this site's 24px root font. */ -}}
+            {{- /* A square gives slide text more room on phones. */ -}}
             <div class="slide-frame relative aspect-square w-full shrink-0 sm:aspect-video">
                 <div class="slide-body absolute inset-0 overflow-y-auto p-6 sm:p-10" tabindex="0">
                     {{ $.Page.RenderString (dict "display" "block") $body }}

@@ -1,10 +1,10 @@
 {{ define "main" }}
 
 {{ if .Data.Singular }}
-<header class="mb-8">
-    <h1 class="text-3xl font-bold mb-2">{{ .Title }}</h1>
+<header class="mb-6 sm:mb-8">
+    <h1 class="page-title">{{ .Title }}</h1>
     {{ with .Content }}
-        <div class="text-base-content/60">{{ . }}</div>
+        <div class="mt-2 text-base-content/60">{{ . }}</div>
     {{ end }}
 </header>
 {{ end }}
@@ -15,13 +15,8 @@
 {{ end }}
 {{ range (.Paginate $pages).Pages }}
 <article class="py-3 flex flex-wrap items-baseline gap-x-3">
-    <a class="text-lg font-semibold text-base-content hover:text-primary" href="{{ .RelPermalink }}">{{ .Title }}</a>
-    <span class="text-sm text-base-content/50">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-        {{ with .ReadingTime }}
-            &middot; {{ . }} min read
-        {{ end }}
-    </span>
+    <a class="post-title-link text-lg font-semibold text-base-content" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <time class="text-sm text-base-content/50" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
 </article>
 {{ end }}
 

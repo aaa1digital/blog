@@ -5,8 +5,8 @@
 {{ if not $paginator.HasPrev }}
 {{ $featured := first 3 (where (where .Site.RegularPages "Type" "post") ".Params.featured" true) }}
 {{ if $featured }}
-<section class="mb-12">
-    <h2 class="text-lg font-bold uppercase tracking-wider text-base-content/50 mb-6">Featured</h2>
+<section class="mb-8 sm:mb-10">
+    <h2 class="mb-3 text-base font-bold uppercase tracking-wider text-base-content/50">Featured</h2>
     <div class="border border-base-content/15 rounded-box">
     {{ range $featured }}
     <a href="{{ .RelPermalink }}" class="block py-6 px-6 border-b border-base-content/10 last:border-b-0 hover:bg-base-200 transition-colors">
@@ -26,30 +26,7 @@
 {{ end }}
 {{ end }}
 
-{{ $pages := where .Site.RegularPages "Type" "post" }}
-{{ range (.Paginate $pages).Pages }}
-<article class="py-8 border-b border-base-content/15 last:border-b-0">
-
-    <h2 class="text-3xl font-bold mb-4">
-        <a class="text-base-content hover:text-primary" href="{{ .RelPermalink }}">{{ .Title }}</a>
-    </h2>
-
-    <div class="flex flex-wrap items-center gap-3 mb-6 text-sm text-base-content/50">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-        {{ with .ReadingTime }}
-            <span>&middot;</span>
-            <span>{{ . }} min read</span>
-        {{ end }}
-        {{ with .GetTerms "tags" }}
-            <span>&middot;</span>
-            {{ range . }}
-                <a class="badge badge-outline badge-primary badge-sm" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
-            {{ end }}
-        {{ end }}
-    </div>
-
-</article>
-{{ end }}
+{{ partial "post-list.html" $paginator.Pages }}
 
 {{ partial "pagination.html" . }}
 
