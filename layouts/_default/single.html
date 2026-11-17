@@ -5,7 +5,12 @@
         <h1 class="text-4xl font-bold mb-3">{{ .Title }}</h1>
         <div class="flex items-center gap-3 text-base-content/50">
             {{ with .Site.Params.author_name }}
-                <span>{{ . }}</span>
+                {{ $author := . }}
+                {{ with $.Site.GetPage "/page/about" }}
+                    <a href="{{ .RelPermalink }}" class="hover:text-primary">{{ $author }}</a>
+                {{ else }}
+                    <span>{{ $author }}</span>
+                {{ end }}
                 <span>&middot;</span>
             {{ end }}
             <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
@@ -26,6 +31,17 @@
                 <a class="badge badge-outline badge-primary" href="{{ .RelPermalink }}">{{ .LinkTitle | urlize }}</a>
             {{ end }}
         </div>
+    {{ end }}
+
+    {{ $posts := where .Site.RegularPages "Type" "post" }}
+    {{ with $posts.Related . | first 3 }}
+        <aside class="mt-8 pt-6 border-t border-base-300" data-pagefind-ignore>
+            <ul class="space-y-3">
+                {{ range . }}
+                    <li><a class="text-primary hover:underline" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                {{ end }}
+            </ul>
+        </aside>
     {{ end }}
 
     <footer class="mt-8 pt-6 border-t border-base-300">

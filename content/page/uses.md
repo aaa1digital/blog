@@ -10,9 +10,7 @@ summary: Tools I use to write this blog.
 - Writing: Obsidian, Bear
 - Code: Lazy Nvim
 - Search Engine: Kagi
-- LLM/AI:
-	- Current: Kagi Assistant, no coding agent.
-	- Past: I've tried so many, it's hard to list them all.
+- LLM/AI: I use AI agents for coding tasks and occasionally to help with research. See [How I Use AI When Writing](/how-i-use-ai-when-writing/) for more about how and whenI use LLMs when I'm writing.
 * Colour Theme: [Catpucchin](https://catppuccin.com) Latte
 * CSS: [Daisy UI](https://daisyui.com)
 * Diagrams: [Mermaid.js](https://mermaid.js.org)

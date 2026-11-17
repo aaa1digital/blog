@@ -1,0 +1,10 @@
+{{ define "main" }}
+<header class="mb-8">
+    <h1 class="text-3xl font-bold">{{ .Data.Plural }}</h1>
+</header>
+<ul class="flex flex-wrap gap-3">
+    {{ range .Data.Terms.Alphabetical }}
+        <li><a class="badge badge-outline badge-primary" href="{{ .Page.RelPermalink }}">{{ .Term }}</a></li>
+    {{ end }}
+</ul>
+{{ end }}
