@@ -10,7 +10,8 @@ elif [[ $# != 0 ]]; then
   exit 2
 fi
 
-DEPLOY_HOST="${DEPLOY_HOST:-a1digital.ca}"
+production_host=a1digital.ca
+DEPLOY_HOST="${DEPLOY_HOST:-$production_host}"
 DEPLOY_USER="${DEPLOY_USER:-my_webapp__2}"
 DEPLOY_PORT="${DEPLOY_PORT:-22}"
 if [[ ! "$DEPLOY_HOST" =~ ^[a-zA-Z0-9_.-]+$ || ! "$DEPLOY_USER" =~ ^[a-zA-Z0-9_.-]+$ || ! "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ ]] ||
@@ -38,17 +39,28 @@ hugo --environment production --destination "$build_dir"
 test -s "$build_dir/index.html"
 test -s "$build_dir/pagefind/pagefind.js"
 
-password="${LFTP_PASSWORD:-}"
-if [[ -z "$password" ]]; then
-  if ! read -r -s -p "SFTP password for $DEPLOY_USER@$DEPLOY_HOST: " password </dev/tty; then
-    printf '\nRun from a terminal or supply LFTP_PASSWORD securely.\n' >&2
-    exit 1
-  fi
-  printf '\n'
-fi
-
-# The My Webapp SFTP account sees its document root as /www.
 (
+  # Keep the password out of shell traces, even when invoked with bash -x.
+  set +x
+  password="${LFTP_PASSWORD:-}"
+  if [[ -z "$password" && "$DEPLOY_HOST" == "$production_host" ]]; then
+    if ! command -v op >/dev/null; then
+      printf 'Install the 1Password CLI (op) or supply LFTP_PASSWORD securely.\n' >&2
+      exit 1
+    fi
+    if ! password="$(op item get 'a1digital.ca sftp' --fields label=password --reveal --format human-readable)" || [[ -z "$password" ]]; then
+      printf 'Could not read the password from the 1Password item "a1digital.ca sftp". Check that the CLI has access to the item and that its password field is set.\n' >&2
+      exit 1
+    fi
+  elif [[ -z "$password" ]]; then
+    if ! read -r -s -p "SFTP password for $DEPLOY_USER@$DEPLOY_HOST: " password </dev/tty; then
+      printf '\nRun from a terminal or supply LFTP_PASSWORD securely.\n' >&2
+      exit 1
+    fi
+    printf '\n'
+  fi
+
+  # The My Webapp SFTP account sees its document root as /www.
   cd -- "$build_dir"
   LFTP_PASSWORD="$password" lftp --norc <<LFTP
 set cmd:fail-exit yes

@@ -1,5 +1,5 @@
 ---
-title: About
+title: Cassia Sheffer
 slug: about
 url: /about/
 summary: I’m a Principal Developer working across languages and frameworks, with over 15 years of development experience in startups, scaleups, and enterprise businesses.
