@@ -63,26 +63,26 @@ html {
   prefersdark: false;
   color-scheme: light;
 
-  --color-base-100: #faf9f4;
-  --color-base-200: #ffe600;
-  --color-base-300: #ffeb00;
-  --color-base-content: #111111;
-  --color-primary: #bd0068;
-  --color-primary-content: #fffbd1;
-  --color-secondary: #005b66;
-  --color-secondary-content: #fffbd1;
-  --color-accent: #5b21b6;
-  --color-accent-content: #fffbd1;
-  --color-neutral: #fffbd1;
-  --color-neutral-content: #111111;
-  --color-info: #005b66;
-  --color-info-content: #fffbd1;
-  --color-success: #245600;
-  --color-success-content: #fffbd1;
-  --color-warning: #6b5300;
-  --color-warning-content: #fffbd1;
-  --color-error: #ab0033;
-  --color-error-content: #fffbd1;
+  --color-base-100: oklch(98.150% 0.00669 97.350);
+  --color-base-200: oklch(95.147% 0.01084 95.166);
+  --color-base-300: oklch(95.147% 0.01084 95.166);
+  --color-base-content: oklch(17.764% 0.00000 0.000);
+  --color-primary: oklch(54.730% 0.22656 349.8);
+  --color-primary-content: oklch(98.150% 0.00669 97.350);
+  --color-secondary: oklch(50.657% 0.08594 200.4);
+  --color-secondary-content: oklch(98.150% 0.00669 97.350);
+  --color-accent: oklch(55.689% 0.29219 302.2);
+  --color-accent-content: oklch(98.150% 0.00669 97.350);
+  --color-neutral: oklch(95.147% 0.01084 95.166);
+  --color-neutral-content: oklch(17.764% 0.00000 0.000);
+  --color-info: oklch(50.657% 0.08594 200.4);
+  --color-info-content: oklch(98.150% 0.00669 97.350);
+  --color-success: oklch(50.705% 0.13125 128.1);
+  --color-success-content: oklch(98.150% 0.00669 97.350);
+  --color-warning: oklch(51.567% 0.10469 96.6);
+  --color-warning-content: oklch(98.150% 0.00669 97.350);
+  --color-error: oklch(54.443% 0.21719 17.7);
+  --color-error-content: oklch(98.150% 0.00669 97.350);
 }
 
 @plugin "daisyui/theme" {
@@ -91,26 +91,26 @@ html {
   prefersdark: true;
   color-scheme: dark;
 
-  --color-base-100: #272727;
-  --color-base-200: #2b2b2b;
-  --color-base-300: #303030;
-  --color-base-content: #f6f4e8;
-  --color-primary: #ffe600;
-  --color-primary-content: #111111;
-  --color-secondary: #00e5ef;
-  --color-secondary-content: #111111;
-  --color-accent: #ff63b8;
-  --color-accent-content: #111111;
-  --color-neutral: #303030;
-  --color-neutral-content: #f6f4e8;
-  --color-info: #00e5ef;
-  --color-info-content: #111111;
-  --color-success: #a8ef00;
-  --color-success-content: #111111;
-  --color-warning: #ffb454;
-  --color-warning-content: #111111;
-  --color-error: #ff7f87;
-  --color-error-content: #111111;
+  --color-base-100: oklch(27.274% 0.00000 0.000);
+  --color-base-200: oklch(30.919% 0.00000 0.000);
+  --color-base-300: oklch(30.919% 0.00000 0.000);
+  --color-base-content: oklch(96.543% 0.01599 98.994);
+  --color-primary: oklch(78.267% 0.15156 349.8);
+  --color-primary-content: oklch(17.764% 0.00000 0.000);
+  --color-secondary: oklch(74.752% 0.12656 200.4);
+  --color-secondary-content: oklch(17.764% 0.00000 0.000);
+  --color-accent: oklch(77.557% 0.13750 302.2);
+  --color-accent-content: oklch(17.764% 0.00000 0.000);
+  --color-neutral: oklch(30.919% 0.00000 0.000);
+  --color-neutral-content: oklch(96.543% 0.01599 98.994);
+  --color-info: oklch(74.752% 0.12656 200.4);
+  --color-info-content: oklch(17.764% 0.00000 0.000);
+  --color-success: oklch(74.716% 0.19531 128.1);
+  --color-success-content: oklch(17.764% 0.00000 0.000);
+  --color-warning: oklch(76.190% 0.15625 96.6);
+  --color-warning-content: oklch(17.764% 0.00000 0.000);
+  --color-error: oklch(77.770% 0.12969 17.7);
+  --color-error-content: oklch(17.764% 0.00000 0.000);
 }
 
 body {
@@ -127,58 +127,72 @@ code, kbd, pre, samp {
 
 /* Opaque text colours keep metadata and code readable on every surface. */
 :root {
-  --brand-yellow: #ffe600;
-  --brand-ink: #111111;
-  --brand-muted: #4b4614;
-  --brand-link: #bd0068;
-  --color-muted: #4b4614;
-  --color-border: #918224;
-  --color-focus: #5b21b6;
-  --color-selection: #ff63b8;
-  --color-selection-content: #111111;
-  --code-surface: #fffbd1;
-  --code-highlight: #ffe600;
-  --code-text: #111111;
-  --syntax-name: #863b00;
-  --syntax-keyword: #8a004f;
-  --syntax-error: #ab0033;
-  --syntax-literal: #783d00;
-  --syntax-type: #6b5300;
-  --syntax-string: #245600;
-  --syntax-string-alt: #005b66;
-  --syntax-function: #005b66;
-  --syntax-operator: #005b66;
-  --syntax-muted: #4b4614;
-  --code-deleted: #ffd0db;
-  --code-inserted: #d8e99b;
-  --slides-surface: #fffbd1;
-  --slides-surface-alt: #fff9ad;
+  --brand-yellow: oklch(89.272% 0.18388 96.610);
+  --brand-ink: oklch(17.764% 0.00000 0.000);
+  --brand-muted: oklch(17.764% 0.00000 0.000);
+  --brand-link: oklch(17.764% 0.00000 0.000);
+  --color-muted: oklch(45.254% 0.01780 94.416);
+  --color-border: oklch(45.254% 0.01780 94.416);
+  --color-focus: oklch(55.689% 0.29219 302.2);
+  --color-selection: oklch(78.267% 0.15156 349.8);
+  --color-selection-content: oklch(17.764% 0.00000 0.000);
+  --code-surface: oklch(95.147% 0.01084 95.166);
+  --code-highlight: oklch(95.147% 0.01084 95.166);
+  --code-text: oklch(17.764% 0.00000 0.000);
+  --syntax-name: oklch(52.334% 0.11250 70.2);
+  --syntax-keyword: oklch(54.730% 0.22656 349.8);
+  --syntax-error: oklch(54.443% 0.21719 17.7);
+  --syntax-literal: oklch(52.334% 0.11250 70.2);
+  --syntax-type: oklch(51.567% 0.10469 96.6);
+  --syntax-string: oklch(50.705% 0.13125 128.1);
+  --syntax-string-alt: oklch(50.705% 0.13125 128.1);
+  --syntax-function: oklch(50.657% 0.08594 200.4);
+  --syntax-operator: oklch(55.689% 0.29219 302.2);
+  --syntax-muted: oklch(45.254% 0.01780 94.416);
+  --code-deleted: oklch(92.898% 0.03594 17.7);
+  --code-inserted: oklch(90.909% 0.23750 128.1);
+  --slides-surface: var(--code-surface);
+  --slides-surface-alt: var(--color-base-100);
+  --prose-marker: oklch(92.543% 0.12812 96.6);
+  --inline-code-surface: oklch(95.147% 0.01084 95.166);
+  --diagram-red: oklch(77.770% 0.12969 17.7);
+  --diagram-pink: oklch(78.267% 0.15156 349.8);
+  --diagram-cyan: oklch(74.752% 0.12656 200.4);
+  --diagram-violet: oklch(77.557% 0.13750 302.2);
+  --diagram-lime: oklch(74.716% 0.19531 128.1);
+  --diagram-neutral: oklch(95.147% 0.01084 95.166);
+  --diff-deleted-text: oklch(47.541% 0.18906 17.7);
+  --diff-inserted-text: oklch(44.283% 0.11563 128.1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-muted: #b8b5a5;
-    --color-border: #aa9c42;
-    --color-focus: #00e5ef;
-    --color-selection: #ff63b8;
-    --color-selection-content: #111111;
-    --code-surface: #303030;
-    --code-highlight: #2b2b2b;
-    --code-text: #f6f4e8;
-    --syntax-name: #ffb454;
-    --syntax-keyword: #ff63b8;
-    --syntax-error: #ff7f87;
-    --syntax-literal: #ffb454;
-    --syntax-type: #ffe600;
-    --syntax-string: #a8ef00;
-    --syntax-string-alt: #6df0b4;
-    --syntax-function: #00e5ef;
-    --syntax-operator: #c59cff;
-    --syntax-muted: #b8b5a5;
+    --color-muted: oklch(77.107% 0.02249 98.203);
+    --color-border: oklch(77.107% 0.02249 98.203);
+    --color-focus: oklch(77.557% 0.13750 302.2);
+    --color-selection: oklch(84.801% 0.09844 349.8);
+    --color-selection-content: oklch(17.764% 0.00000 0.000);
+    --code-surface: oklch(30.919% 0.00000 0.000);
+    --code-highlight: oklch(30.919% 0.00000 0.000);
+    --code-text: oklch(96.543% 0.01599 98.994);
+    --syntax-name: oklch(77.273% 0.16719 70.2);
+    --syntax-keyword: oklch(78.267% 0.15156 349.8);
+    --syntax-error: oklch(77.770% 0.12969 17.7);
+    --syntax-literal: oklch(77.273% 0.16719 70.2);
+    --syntax-type: oklch(76.190% 0.15625 96.6);
+    --syntax-string: oklch(74.716% 0.19531 128.1);
+    --syntax-string-alt: oklch(74.716% 0.19531 128.1);
+    --syntax-function: oklch(74.752% 0.12656 200.4);
+    --syntax-operator: oklch(77.557% 0.13750 302.2);
+    --syntax-muted: oklch(77.107% 0.02249 98.203);
     --code-deleted: #45242b;
     --code-inserted: #26351a;
-    --slides-surface: #303030;
-    --slides-surface-alt: #2b2b2b;
+    --slides-surface: var(--code-surface);
+    --slides-surface-alt: var(--color-base-100);
+    --prose-marker: oklch(83.523% 0.17188 96.6);
+    --inline-code-surface: oklch(28.908% 0 0);
+    --diff-deleted-text: var(--syntax-error);
+    --diff-inserted-text: var(--syntax-string);
   }
 }
 
@@ -188,15 +202,15 @@ code, kbd, pre, samp {
 body > .footer {
   background-color: var(--brand-yellow);
   color: var(--brand-ink);
-  --color-base-100: #fff248;
-  --color-base-200: #ffe600;
+  --color-base-100: oklch(92.543% 0.12812 96.6);
+  --color-base-200: var(--brand-yellow);
   --color-base-content: var(--brand-ink);
   --color-primary: var(--brand-link);
-  --color-neutral: #fffbd1;
+  --color-neutral: oklch(95.147% 0.01084 95.166);
   --color-neutral-content: var(--brand-ink);
   --color-muted: var(--brand-muted);
-  --color-border: #918224;
-  --color-focus: #5b21b6;
+  --color-border: oklch(45.254% 0.01780 94.416);
+  --color-focus: oklch(48.596% 0.25625 302.2);
 }
 
 /* Preserve every existing text size and weight, replacing faded colours only. */
@@ -227,7 +241,7 @@ body > .footer {
   --tw-prose-captions: var(--color-muted);
   --tw-prose-kbd: var(--color-base-content);
   --tw-prose-kbd-shadows: var(--color-base-content);
-  --tw-prose-code: var(--syntax-keyword);
+  --tw-prose-code: var(--code-text);
   --tw-prose-pre-code: var(--code-text);
   --tw-prose-pre-bg: var(--code-surface);
   --tw-prose-th-borders: var(--color-border);
@@ -257,9 +271,9 @@ article > footer a {
 .menu :where(li > a).menu-active {
   background-color: var(--brand-ink);
   color: var(--brand-yellow);
-  --color-base-content: #ffe600;
-  --color-muted: #ffe600;
-  --color-primary: #ffe600;
+  --color-base-content: var(--brand-yellow);
+  --color-muted: var(--brand-yellow);
+  --color-primary: var(--brand-yellow);
 }
 
 #search-results,
@@ -276,6 +290,25 @@ article > footer a {
 ::selection {
   background-color: var(--color-selection);
   color: var(--color-selection-content);
+}
+
+/* Use neutral surfaces for inline code, independent of syntax token colours. */
+article code:not(pre code) {
+  background-color: var(--inline-code-surface);
+  color: var(--code-text);
+}
+
+/* Each wrapped line gets a soft, slightly angled felt marker stroke. */
+article mark {
+  color: var(--brand-ink);
+  background-color: transparent;
+  background-image:
+    linear-gradient(178deg, transparent 3%, color-mix(in oklch, var(--prose-marker), var(--brand-ink) 8%) 9%, transparent 17%),
+    linear-gradient(181deg, transparent 1%, var(--prose-marker) 7%, var(--prose-marker) 92%, transparent 99%);
+  border-radius: 0.42em 0.15em 0.32em 0.14em / 0.16em 0.25em 0.12em 0.2em;
+  box-shadow: inset 0.09em 0 color-mix(in oklch, var(--prose-marker), transparent 55%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* Chroma code block background — override micro.blog defaults */
@@ -368,10 +401,10 @@ pre.chroma {
 .chroma .cp { color: var(--syntax-keyword) !important; font-weight: bold !important; }
 .chroma .cpf { color: var(--syntax-string) !important; }
 /* Generic */
-.chroma .gd { color: var(--syntax-error) !important; background-color: var(--code-deleted) !important; }
+.chroma .gd { color: var(--diff-deleted-text) !important; background-color: var(--code-deleted) !important; }
 .chroma .ge { font-style: italic !important; }
 .chroma .gh { color: var(--syntax-function) !important; font-weight: bold !important; }
-.chroma .gi { color: var(--syntax-string) !important; background-color: var(--code-inserted) !important; }
+.chroma .gi { color: var(--diff-inserted-text) !important; background-color: var(--code-inserted) !important; }
 .chroma .go { color: var(--syntax-muted) !important; }
 .chroma .gp { color: var(--syntax-muted) !important; font-weight: bold !important; }
 .chroma .gs { font-weight: bold !important; }
@@ -434,42 +467,6 @@ pre.chroma {
 .slides .slide-body > :last-child,
 .slides .slide-notes > :last-child {
   margin-bottom: 0;
-}
-
-/* Keep diagram lines, labels and author-defined node colours accessible. */
-.mermaid .node :is(rect, circle, ellipse, polygon, path) {
-  fill: var(--brand-yellow) !important;
-  stroke: var(--brand-ink) !important;
-}
-
-/* Retain the distinct categories used by diagrams with authored colours. */
-.mermaid .node:is(.red, .loadbalancer) :is(rect, circle, ellipse, polygon, path) {
-  fill: #ff63b8 !important;
-}
-
-.mermaid .node:is(.blue, .container) :is(rect, circle, ellipse, polygon, path) {
-  fill: #00e5ef !important;
-}
-
-.mermaid .node.worker :is(rect, circle, ellipse, polygon, path) {
-  fill: #c59cff !important;
-}
-
-.mermaid .node.thread :is(rect, circle, ellipse, polygon, path) {
-  fill: #a8ef00 !important;
-}
-
-.mermaid .node.white :is(rect, circle, ellipse, polygon, path) {
-  fill: #fffbd1 !important;
-}
-
-.mermaid .nodeLabel,
-.mermaid .nodeLabel p {
-  color: var(--brand-ink) !important;
-}
-
-.mermaid .node text {
-  fill: var(--brand-ink) !important;
 }
 
 /* Edge labels and stick-figure captions sit on the page, outside filled nodes. */

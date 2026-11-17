@@ -14,71 +14,49 @@
 
   var isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-  var themeVariables = isDark
-    ? {
-        primaryColor: '#ffe600',
-        primaryTextColor: '#111111',
-        primaryBorderColor: '#111111',
-        lineColor: '#b8b5a5',
-        secondaryColor: '#00e5ef',
-        secondaryTextColor: '#111111',
-        tertiaryColor: '#303030',
-        tertiaryTextColor: '#f6f4e8',
-        textColor: '#f6f4e8',
-        background: '#272727',
-        noteBkgColor: '#303030',
-        noteTextColor: '#f6f4e8',
-        noteBorderColor: '#aa9c42',
-        actorBkg: '#ffe600',
-        actorTextColor: '#111111',
-        actorBorder: '#111111',
-        signalColor: '#b8b5a5',
-        signalTextColor: '#f6f4e8',
-        labelBoxBkgColor: '#303030',
-        labelBoxBorderColor: '#aa9c42',
-        labelTextColor: '#f6f4e8',
-        loopTextColor: '#f6f4e8',
-        activationBkgColor: '#ffe600',
-        activationBorderColor: '#111111',
-        sequenceNumberColor: '#111111',
-        edgeLabelBackground: '#303030',
-        clusterBkg: '#303030',
-        clusterBorder: '#aa9c42',
-        titleColor: '#f6f4e8',
-        fontFamily: "'Source Sans 3', sans-serif",
-      }
-    : {
-        primaryColor: '#ffe600',
-        primaryTextColor: '#111111',
-        primaryBorderColor: '#111111',
-        lineColor: '#4b4614',
-        secondaryColor: '#ff63b8',
-        secondaryTextColor: '#111111',
-        tertiaryColor: '#fffbd1',
-        tertiaryTextColor: '#111111',
-        textColor: '#111111',
-        background: '#faf9f4',
-        noteBkgColor: '#fffbd1',
-        noteTextColor: '#111111',
-        noteBorderColor: '#918224',
-        actorBkg: '#ffe600',
-        actorTextColor: '#111111',
-        actorBorder: '#111111',
-        signalColor: '#4b4614',
-        signalTextColor: '#111111',
-        labelBoxBkgColor: '#ffe600',
-        labelBoxBorderColor: '#918224',
-        labelTextColor: '#111111',
-        loopTextColor: '#111111',
-        activationBkgColor: '#ff63b8',
-        activationBorderColor: '#111111',
-        sequenceNumberColor: '#fffbd1',
-        edgeLabelBackground: '#fffbd1',
-        clusterBkg: '#fffbd1',
-        clusterBorder: '#918224',
-        titleColor: '#111111',
-        fontFamily: "'Source Sans 3', sans-serif",
-      };
+  // Mermaid derives some SVG colours internally and expects sRGB hex values.
+  // These are the sRGB equivalents of the OKLCH palette in main.css.
+  var ink = '#111111';
+  var yellow = '#ffda00';
+  var pink = '#ff8dc6';
+  var text = isDark ? '#f6f4e8' : ink;
+  var surface = isDark ? '#303030' : '#f1efe7';
+  var background = isDark ? '#272727' : '#faf9f4';
+  var line = isDark ? '#b8b5a5' : '#59564b';
+
+  var themeVariables = {
+    darkMode: isDark,
+    primaryColor: yellow,
+    primaryTextColor: ink,
+    primaryBorderColor: ink,
+    lineColor: line,
+    secondaryColor: isDark ? '#05c5cd' : pink,
+    secondaryTextColor: ink,
+    tertiaryColor: surface,
+    tertiaryTextColor: text,
+    textColor: text,
+    background: background,
+    noteBkgColor: surface,
+    noteTextColor: text,
+    noteBorderColor: line,
+    actorBkg: yellow,
+    actorTextColor: ink,
+    actorBorder: ink,
+    signalColor: line,
+    signalTextColor: text,
+    labelBoxBkgColor: surface,
+    labelBoxBorderColor: line,
+    labelTextColor: text,
+    loopTextColor: text,
+    activationBkgColor: isDark ? yellow : pink,
+    activationBorderColor: ink,
+    sequenceNumberColor: ink,
+    edgeLabelBackground: surface,
+    clusterBkg: surface,
+    clusterBorder: line,
+    titleColor: text,
+    fontFamily: "'Source Sans 3', sans-serif",
+  };
 
   import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
     .then(function (mod) {
@@ -87,7 +65,34 @@
         theme: 'base',
         themeVariables: themeVariables,
       });
-      mod.default.run();
+      return mod.default.run({ nodes: sources }).then(function () {
+        // Mermaid's authored class rules are ID-scoped and important. Set the
+        // paints and labels without changing the diagram's structure.
+        var nodeColours = [
+          ['.red', '--diagram-red'],
+          ['.loadbalancer', '--diagram-pink'],
+          ['.blue, .container', '--diagram-cyan'],
+          ['.worker', '--diagram-violet'],
+          ['.thread', '--diagram-lime'],
+          ['.white', '--diagram-neutral'],
+        ];
+        sources.forEach(function (diagram) {
+          diagram.querySelectorAll('.node').forEach(function (node) {
+            var role = nodeColours.find(function (entry) { return node.matches(entry[0]); });
+            var fill = role ? role[1] : '--brand-yellow';
+            node.querySelectorAll(':scope > :is(rect, circle, ellipse, polygon, path)').forEach(function (shape) {
+              shape.style.setProperty('fill', 'var(' + fill + ')', 'important');
+              shape.style.setProperty('stroke', 'var(--color-base-content)', 'important');
+            });
+            node.querySelectorAll('.nodeLabel, .nodeLabel p').forEach(function (label) {
+              label.style.setProperty('color', 'var(--brand-ink)', 'important');
+            });
+            node.querySelectorAll('text, tspan').forEach(function (label) {
+              label.style.setProperty('fill', 'var(--brand-ink)', 'important');
+            });
+          });
+        });
+      });
     })
     .catch(function () {
       document.querySelectorAll('.mermaid').forEach(function (el) {
