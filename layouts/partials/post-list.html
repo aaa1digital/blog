@@ -1,0 +1,15 @@
+<div>
+    {{ range . }}
+    <article class="py-5 first:pt-0 last:pb-0 sm:py-6">
+        <h2 class="text-xl leading-tight font-bold wrap-anywhere sm:text-2xl">
+            <a class="post-title-link text-base-content" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </h2>
+        <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-base-content/50">
+            <time class="whitespace-nowrap" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+            {{ with .GetTerms "tags" }}
+                {{ partial "post-tags.html" . }}
+            {{ end }}
+        </div>
+    </article>
+    {{ end }}
+</div>

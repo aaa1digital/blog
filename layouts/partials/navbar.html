@@ -1,64 +1,57 @@
-<div class="navbar relative bg-base-200 px-4 py-0">
-    <div class="flex-1">
-        <a class="text-xl font-bold text-base-content hover:text-primary" href="/">
+<header class="site-grid site-header">
+    <nav class="relative flex min-h-14 items-center gap-1 sm:min-h-16 sm:gap-4" aria-label="Main">
+        <a class="site-wordmark mr-auto text-base font-bold text-base-content hover:text-primary sm:text-xl" href="/">
             {{ with .Site.Params.logo }}
-                <img class="h-8" src="{{ . }}" alt="{{ $.Site.Title }}">
+                <img class="h-8 object-contain" src="{{ . }}" alt="{{ $.Site.Title }}">
             {{ else }}
                 {{ .Site.Title }}
             {{ end }}
         </a>
-    </div>
-    {{/* Desktop nav */}}
-    <div class="hidden sm:flex flex-none">
-        <ul class="flex items-center gap-4">
+        {{/* Desktop nav */}}
+        <ul class="hidden flex-none items-center gap-4 text-sm sm:flex">
             {{ range .Site.Menus.main }}
             <li>
-                <a class="text-base-content/70 hover:text-primary text-sm" href="{{ .URL }}">{{ .Name }}</a>
+                <a class="text-base-content/70 hover:text-primary" href="{{ .URL }}">{{ .Name }}</a>
             </li>
             {{ end }}
         </ul>
-    </div>
-    {{/* Search toggle */}}
-    <div class="ml-2 flex-none">
-        <button id="search-toggle" type="button" class="btn btn-ghost btn-sm px-2 text-base-content/70" aria-label="Search (⌘K)" title="Search (⌘K)">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4">
+        <button id="search-toggle" type="button" class="btn btn-ghost size-11 flex-none p-0 text-base-content/70" aria-label="Search (⌘K)" title="Search (⌘K)">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
             </svg>
         </button>
-    </div>
-    {{/* Mobile hamburger dropdown */}}
-    <div class="sm:hidden flex-none">
-        <div class="dropdown dropdown-end">
-            <label tabindex="0" class="btn btn-ghost btn-sm">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+        {{/* Mobile nav */}}
+        <details class="dropdown dropdown-end flex-none sm:hidden">
+            <summary class="btn btn-ghost size-11 p-0 [&::-webkit-details-marker]:hidden" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
                 </svg>
-            </label>
-            <ul tabindex="0" class="dropdown-content menu bg-base-200 rounded-box z-10 w-52 p-2 shadow">
+            </summary>
+            <ul class="dropdown-content menu bg-base-200 rounded-box z-10 w-52 p-2 shadow">
                 {{ range .Site.Menus.main }}
                 <li>
-                    <a class="text-base-content/70 hover:text-primary text-sm" href="{{ .URL }}">{{ .Name }}</a>
+                    <a class="text-base-content/70 hover:text-primary" href="{{ .URL }}">{{ .Name }}</a>
                 </li>
                 {{ end }}
             </ul>
+        </details>
+        {{/* Search overlay covers the nav while active. */}}
+        <div id="search-overlay" class="absolute inset-0 z-20 hidden items-center bg-base-200">
+            <input id="search-input" type="search" placeholder="Search…" aria-label="Search posts" autocomplete="off"
+                   class="input input-bordered h-11 w-full">
         </div>
-    </div>
-    {{/* Search overlay — covers the nav while active */}}
-    <div id="search-overlay" class="absolute inset-0 z-20 hidden items-center bg-base-200 px-4">
-        <input id="search-input" type="search" placeholder="Search…" autocomplete="off"
-               class="input input-sm input-bordered w-full">
-    </div>
-    <ul id="search-results"
-        class="menu absolute left-4 right-4 top-full z-20 mx-auto hidden max-h-[70vh] max-w-xl flex-nowrap overflow-y-auto rounded-box bg-neutral text-neutral-content shadow-lg"></ul>
-    <template id="search-result-template">
-        <li>
-            <a class="flex flex-col items-start gap-1 py-2">
-                <span class="search-result-title font-semibold"></span>
-                <span class="search-result-excerpt text-sm text-base-content/70"></span>
-            </a>
-        </li>
-    </template>
-    <template id="search-message-template">
-        <li><span class="menu-title"></span></li>
-    </template>
-</div>
+        <ul id="search-results"
+            class="menu absolute right-0 top-full z-20 hidden max-h-[70vh] w-full max-w-[24rem] flex-nowrap overflow-y-auto rounded-box bg-neutral text-neutral-content shadow-lg"></ul>
+        <template id="search-result-template">
+            <li>
+                <a class="flex flex-col items-start gap-1 py-2">
+                    <span class="search-result-title font-semibold"></span>
+                    <span class="search-result-excerpt text-sm text-base-content/70"></span>
+                </a>
+            </li>
+        </template>
+        <template id="search-message-template">
+            <li><span class="menu-title"></span></li>
+        </template>
+    </nav>
+</header>

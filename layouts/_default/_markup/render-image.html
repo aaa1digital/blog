@@ -7,7 +7,7 @@
   <img>, matching the embedded hook.
 
   Widths are capped at the original so nothing is upscaled; the sizes attribute
-  matches the max-w-xl (36rem) article column in baseof.html.
+  matches the .site-grid reading column and gutters in main.css.
 */ -}}
 {{- $widths := slice 576 864 1152 -}}
 {{- $u := urls.Parse .Destination -}}
@@ -41,7 +41,7 @@
   {{- end -}}
   <img
     src="{{ $fallback.RelPermalink }}"
-    {{ with $srcset }}srcset="{{ delimit . ", " }}" sizes="(max-width: 36rem) 100vw, 36rem"{{ end }}
+    {{ with $srcset }}srcset="{{ delimit . ", " }}" sizes="min(33.5rem, 100vw - clamp(4rem / 3, 8vw, 8rem / 3))"{{ end }}
     width="{{ $fallback.Width }}"
     height="{{ $fallback.Height }}"
     loading="lazy"

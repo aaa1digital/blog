@@ -3,19 +3,16 @@
 @plugin "@tailwindcss/typography";
 @plugin "daisyui";
 
-@font-face {
-  font-family: 'Source Serif 4';
-  src: url('/fonts/SourceSerif4Variable-Roman.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
+@theme {
+  /* Keep the spacing scale at 4px with the larger root font. */
+  --spacing: calc(1rem / 6);
 }
 
 @font-face {
-  font-family: 'Source Serif 4';
-  src: url('/fonts/SourceSerif4Variable-Italic.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: italic;
+  font-family: 'Barlow Semi Condensed';
+  src: url('/fonts/BarlowSemiCondensed-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
   font-display: swap;
 }
 
@@ -52,7 +49,25 @@
 }
 
 html {
-  font-size: 24px;
+  font-size: 150%;
+}
+
+.site-grid {
+  --gutter: clamp(2rem / 3, 4vw, 4rem / 3);
+  display: grid;
+  grid-template-columns: minmax(var(--gutter), 1fr) minmax(0, 33.5rem) minmax(var(--gutter), 1fr);
+}
+
+.site-grid > * {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.page-title {
+  font-size: clamp(1.5rem, 1.1rem + 2.5vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
 }
 
 /* Yellow Pages: warm brand yellow with accessible text variants.
@@ -67,7 +82,7 @@ html {
   --color-base-200: oklch(95.147% 0.01084 95.166);
   --color-base-300: oklch(95.147% 0.01084 95.166);
   --color-base-content: oklch(17.764% 0.00000 0.000);
-  --color-primary: oklch(54.730% 0.22656 349.8);
+  --color-primary: #665400;
   --color-primary-content: oklch(98.150% 0.00669 97.350);
   --color-secondary: oklch(50.657% 0.08594 200.4);
   --color-secondary-content: oklch(98.150% 0.00669 97.350);
@@ -95,8 +110,8 @@ html {
   --color-base-200: oklch(30.919% 0.00000 0.000);
   --color-base-300: oklch(30.919% 0.00000 0.000);
   --color-base-content: oklch(96.543% 0.01599 98.994);
-  --color-primary: oklch(78.267% 0.15156 349.8);
-  --color-primary-content: oklch(17.764% 0.00000 0.000);
+  --color-primary: var(--brand-yellow);
+  --color-primary-content: var(--brand-ink);
   --color-secondary: oklch(74.752% 0.12656 200.4);
   --color-secondary-content: oklch(17.764% 0.00000 0.000);
   --color-accent: oklch(77.557% 0.13750 302.2);
@@ -114,11 +129,19 @@ html {
 }
 
 body {
-  font-family: 'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+@layer base {
+  main :where(a[href]) {
+    color: var(--color-primary);
+  }
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-wordmark,
+.post-title-link {
+  font-family: 'Barlow Semi Condensed', 'Source Sans 3', sans-serif;
 }
 
 code, kbd, pre, samp {
@@ -131,11 +154,11 @@ code, kbd, pre, samp {
   --brand-ink: oklch(17.764% 0.00000 0.000);
   --brand-muted: oklch(17.764% 0.00000 0.000);
   --brand-link: oklch(17.764% 0.00000 0.000);
+  --listing-accent-text: var(--brand-ink);
+  --listing-accent-background: var(--brand-yellow);
   --color-muted: oklch(45.254% 0.01780 94.416);
   --color-border: oklch(45.254% 0.01780 94.416);
   --color-focus: oklch(55.689% 0.29219 302.2);
-  --color-selection: oklch(78.267% 0.15156 349.8);
-  --color-selection-content: oklch(17.764% 0.00000 0.000);
   --code-surface: oklch(95.147% 0.01084 95.166);
   --code-highlight: oklch(95.147% 0.01084 95.166);
   --code-text: oklch(17.764% 0.00000 0.000);
@@ -167,11 +190,11 @@ code, kbd, pre, samp {
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --listing-accent-text: var(--brand-yellow);
+    --listing-accent-background: transparent;
     --color-muted: oklch(77.107% 0.02249 98.203);
     --color-border: oklch(77.107% 0.02249 98.203);
     --color-focus: oklch(77.557% 0.13750 302.2);
-    --color-selection: oklch(84.801% 0.09844 349.8);
-    --color-selection-content: oklch(17.764% 0.00000 0.000);
     --code-surface: oklch(30.919% 0.00000 0.000);
     --code-highlight: oklch(30.919% 0.00000 0.000);
     --code-text: oklch(96.543% 0.01599 98.994);
@@ -198,8 +221,8 @@ code, kbd, pre, samp {
 
 /* Yellow-and-black navigation anchors both colour schemes. Local tokens also
    keep its dropdowns, search field and interaction states on the same palette. */
-.navbar,
-body > .footer {
+.site-header,
+.site-footer {
   background-color: var(--brand-yellow);
   color: var(--brand-ink);
   --color-base-100: oklch(92.543% 0.12812 96.6);
@@ -213,7 +236,7 @@ body > .footer {
   --color-focus: oklch(48.596% 0.25625 302.2);
 }
 
-/* Preserve every existing text size and weight, replacing faded colours only. */
+/* Replace faded text colours with the shared muted colour. */
 [class~="text-base-content/30"],
 [class~="text-base-content/50"],
 [class~="text-base-content/60"],
@@ -227,7 +250,28 @@ body > .footer {
   border-color: var(--color-border);
 }
 
+.tag-badge {
+  --badge-color: var(--listing-accent-text);
+  --badge-bg: var(--listing-accent-background);
+}
+
+.post-tag {
+  background-color: color-mix(in oklch, var(--color-primary) 8%, var(--color-base-100));
+  color: color-mix(in oklch, var(--color-primary) 30%, var(--color-muted));
+}
+
+.post-tag:is(:hover, :focus-visible) {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.pagination-link {
+  background-color: var(--listing-accent-background);
+  color: var(--listing-accent-text);
+}
+
 .prose {
+  overflow-wrap: anywhere;
   --tw-prose-body: var(--color-base-content);
   --tw-prose-headings: var(--color-base-content);
   --tw-prose-lead: var(--color-muted);
@@ -288,8 +332,8 @@ article > footer a {
 }
 
 ::selection {
-  background-color: var(--color-selection);
-  color: var(--color-selection-content);
+  background-color: var(--brand-yellow);
+  color: var(--brand-ink);
 }
 
 /* Use neutral surfaces for inline code, independent of syntax token colours. */
@@ -298,15 +342,41 @@ article code:not(pre code) {
   color: var(--code-text);
 }
 
-/* Each wrapped line gets a soft, slightly angled felt marker stroke. */
 article mark {
+  --marker-color: var(--prose-marker);
+}
+
+.prose :where(a[href]:not(.btn, .not-prose, .not-prose *)) {
+  text-underline-offset: 0.12em;
+
+  &:is(:hover, :focus-visible) {
+    text-decoration-thickness: 0.12em;
+
+    :where(code) {
+      background-color: transparent;
+      color: inherit;
+    }
+  }
+}
+
+.post-tag:focus-visible,
+.prose :where(a[href]:not(.btn, .not-prose, .not-prose *)):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Each wrapped line gets a soft, slightly angled felt marker stroke. */
+article mark,
+.post-title-link:is(:hover, :focus-visible),
+.prose :where(a[href]:not(.btn, .not-prose, .not-prose *)):is(:hover, :focus-visible) {
+  --marker-fill: var(--marker-color, var(--brand-yellow));
   color: var(--brand-ink);
   background-color: transparent;
   background-image:
-    linear-gradient(178deg, transparent 3%, color-mix(in oklch, var(--prose-marker), var(--brand-ink) 8%) 9%, transparent 17%),
-    linear-gradient(181deg, transparent 1%, var(--prose-marker) 7%, var(--prose-marker) 92%, transparent 99%);
+    linear-gradient(178deg, transparent 3%, color-mix(in oklch, var(--marker-fill), var(--brand-ink) 8%) 9%, transparent 17%),
+    linear-gradient(181deg, transparent 1%, var(--marker-fill) 7%, var(--marker-fill) 92%, transparent 99%);
   border-radius: 0.42em 0.15em 0.32em 0.14em / 0.16em 0.25em 0.12em 0.2em;
-  box-shadow: inset 0.09em 0 color-mix(in oklch, var(--prose-marker), transparent 55%);
+  box-shadow: inset 0.09em 0 color-mix(in oklch, var(--marker-fill), transparent 55%);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }

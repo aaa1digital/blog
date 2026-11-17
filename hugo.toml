@@ -1,6 +1,6 @@
 baseURL = 'https://enumerator.dev/'
 locale = 'en-CA'
-title = 'enumerator.dev'
+title = 'a1digital.ca'
 rssLimit = 25
 enableRobotsTXT = true
 pluralizeListTitles = false
@@ -19,7 +19,7 @@ weight = 100
 
 [pagination]
 
-pagerSize = 10
+pagerSize = 25
 
 [params]
 

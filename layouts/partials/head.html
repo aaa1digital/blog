@@ -20,9 +20,9 @@
 <meta name="twitter:image" content="{{ $image.Permalink }}">
 <meta name="twitter:image:alt" content="{{ $metadata.title }}">
 {{ partial "structured-data.html" (dict "page" . "metadata" $metadata) }}
-<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}?v=a1-barlow-condensed" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}?v=a1-barlow-condensed" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}?v=a1-barlow-condensed">
 {{ with resources.Get "css/main.css" }}
   {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
   {{ with . | css.TailwindCSS $opts }}

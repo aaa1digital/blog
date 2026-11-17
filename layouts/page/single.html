@@ -2,13 +2,13 @@
 <article>
 
     {{ if ne .Params.hide_title true }}
-    <header class="mb-8">
-        <h1 class="text-4xl font-bold">{{ .Title }}</h1>
+    <header class="mb-6 sm:mb-8">
+        <h1 class="page-title">{{ .Title }}</h1>
     </header>
 
     {{ with .Params.images }}
         {{ with index . 0 }}
-        <figure class="mb-8">
+        <figure class="mb-6 sm:mb-8">
             <img
                 class="w-full rounded-lg"
                 src="{{ . }}"
