@@ -14,39 +14,49 @@
 
   var isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-  var themeVariables = isDark
-    ? {
-        primaryColor: '#cba6f7',
-        primaryTextColor: '#1e1e2e',
-        primaryBorderColor: '#313244',
-        lineColor: '#7f849c',
-        secondaryColor: '#89b4fa',
-        secondaryTextColor: '#1e1e2e',
-        tertiaryColor: '#181825',
-        tertiaryTextColor: '#cdd6f4',
-        textColor: '#cdd6f4',
-        background: '#1e1e2e',
-        noteBkgColor: '#181825',
-        noteTextColor: '#cdd6f4',
-        noteBorderColor: '#313244',
-        fontFamily: "'Source Sans 3', sans-serif",
-      }
-    : {
-        primaryColor: '#8839ef',
-        primaryTextColor: '#eff1f5',
-        primaryBorderColor: '#ccd0da',
-        lineColor: '#8c8fa1',
-        secondaryColor: '#1e66f5',
-        secondaryTextColor: '#eff1f5',
-        tertiaryColor: '#e6e9ef',
-        tertiaryTextColor: '#4c4f69',
-        textColor: '#4c4f69',
-        background: '#eff1f5',
-        noteBkgColor: '#e6e9ef',
-        noteTextColor: '#4c4f69',
-        noteBorderColor: '#ccd0da',
-        fontFamily: "'Source Sans 3', sans-serif",
-      };
+  // Mermaid derives some SVG colours internally and expects sRGB hex values.
+  // These are the sRGB equivalents of the OKLCH palette in main.css.
+  var ink = '#111111';
+  var yellow = '#ffda00';
+  var pink = '#ff8dc6';
+  var text = isDark ? '#f6f4e8' : ink;
+  var surface = isDark ? '#303030' : '#f1efe7';
+  var background = isDark ? '#272727' : '#faf9f4';
+  var line = isDark ? '#b8b5a5' : '#59564b';
+
+  var themeVariables = {
+    darkMode: isDark,
+    primaryColor: yellow,
+    primaryTextColor: ink,
+    primaryBorderColor: ink,
+    lineColor: line,
+    secondaryColor: isDark ? '#05c5cd' : pink,
+    secondaryTextColor: ink,
+    tertiaryColor: surface,
+    tertiaryTextColor: text,
+    textColor: text,
+    background: background,
+    noteBkgColor: surface,
+    noteTextColor: text,
+    noteBorderColor: line,
+    actorBkg: yellow,
+    actorTextColor: ink,
+    actorBorder: ink,
+    signalColor: line,
+    signalTextColor: text,
+    labelBoxBkgColor: surface,
+    labelBoxBorderColor: line,
+    labelTextColor: text,
+    loopTextColor: text,
+    activationBkgColor: isDark ? yellow : pink,
+    activationBorderColor: ink,
+    sequenceNumberColor: ink,
+    edgeLabelBackground: surface,
+    clusterBkg: surface,
+    clusterBorder: line,
+    titleColor: text,
+    fontFamily: "'Source Sans 3', sans-serif",
+  };
 
   import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
     .then(function (mod) {
@@ -55,7 +65,34 @@
         theme: 'base',
         themeVariables: themeVariables,
       });
-      mod.default.run();
+      return mod.default.run({ nodes: sources }).then(function () {
+        // Mermaid's authored class rules are ID-scoped and important. Set the
+        // paints and labels without changing the diagram's structure.
+        var nodeColours = [
+          ['.red', '--diagram-red'],
+          ['.loadbalancer', '--diagram-pink'],
+          ['.blue, .container', '--diagram-cyan'],
+          ['.worker', '--diagram-violet'],
+          ['.thread', '--diagram-lime'],
+          ['.white', '--diagram-neutral'],
+        ];
+        sources.forEach(function (diagram) {
+          diagram.querySelectorAll('.node').forEach(function (node) {
+            var role = nodeColours.find(function (entry) { return node.matches(entry[0]); });
+            var fill = role ? role[1] : '--brand-yellow';
+            node.querySelectorAll(':scope > :is(rect, circle, ellipse, polygon, path)').forEach(function (shape) {
+              shape.style.setProperty('fill', 'var(' + fill + ')', 'important');
+              shape.style.setProperty('stroke', 'var(--color-base-content)', 'important');
+            });
+            node.querySelectorAll('.nodeLabel, .nodeLabel p').forEach(function (label) {
+              label.style.setProperty('color', 'var(--brand-ink)', 'important');
+            });
+            node.querySelectorAll('text, tspan').forEach(function (label) {
+              label.style.setProperty('fill', 'var(--brand-ink)', 'important');
+            });
+          });
+        });
+      });
     })
     .catch(function () {
       document.querySelectorAll('.mermaid').forEach(function (el) {

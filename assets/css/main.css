@@ -55,60 +55,62 @@ html {
   font-size: 24px;
 }
 
+/* Yellow Pages: warm brand yellow with accessible text variants.
+   Keep the existing daisyUI sizing and radii; only the palette changes. */
 @plugin "daisyui/theme" {
-  name: "catppuccin-latte";
+  name: "yellow-pages-light";
   default: true;
   prefersdark: false;
   color-scheme: light;
 
-  --color-base-100: #eff1f5;
-  --color-base-200: #e6e9ef;
-  --color-base-300: #dce0e8;
-  --color-base-content: #4c4f69;
-  --color-primary: #8839ef;
-  --color-primary-content: #eff1f5;
-  --color-secondary: #1e66f5;
-  --color-secondary-content: #eff1f5;
-  --color-accent: #ea76cb;
-  --color-accent-content: #eff1f5;
-  --color-neutral: #ccd0da;
-  --color-neutral-content: #4c4f69;
-  --color-info: #209fb5;
-  --color-info-content: #eff1f5;
-  --color-success: #40a02b;
-  --color-success-content: #eff1f5;
-  --color-warning: #df8e1d;
-  --color-warning-content: #eff1f5;
-  --color-error: #d20f39;
-  --color-error-content: #eff1f5;
+  --color-base-100: oklch(98.150% 0.00669 97.350);
+  --color-base-200: oklch(95.147% 0.01084 95.166);
+  --color-base-300: oklch(95.147% 0.01084 95.166);
+  --color-base-content: oklch(17.764% 0.00000 0.000);
+  --color-primary: oklch(54.730% 0.22656 349.8);
+  --color-primary-content: oklch(98.150% 0.00669 97.350);
+  --color-secondary: oklch(50.657% 0.08594 200.4);
+  --color-secondary-content: oklch(98.150% 0.00669 97.350);
+  --color-accent: oklch(55.689% 0.29219 302.2);
+  --color-accent-content: oklch(98.150% 0.00669 97.350);
+  --color-neutral: oklch(95.147% 0.01084 95.166);
+  --color-neutral-content: oklch(17.764% 0.00000 0.000);
+  --color-info: oklch(50.657% 0.08594 200.4);
+  --color-info-content: oklch(98.150% 0.00669 97.350);
+  --color-success: oklch(50.705% 0.13125 128.1);
+  --color-success-content: oklch(98.150% 0.00669 97.350);
+  --color-warning: oklch(51.567% 0.10469 96.6);
+  --color-warning-content: oklch(98.150% 0.00669 97.350);
+  --color-error: oklch(54.443% 0.21719 17.7);
+  --color-error-content: oklch(98.150% 0.00669 97.350);
 }
 
 @plugin "daisyui/theme" {
-  name: "catppuccin-macchiato";
+  name: "yellow-pages-dark";
   default: false;
   prefersdark: true;
   color-scheme: dark;
 
-  --color-base-100: #24273a;
-  --color-base-200: #1e2030;
-  --color-base-300: #181926;
-  --color-base-content: #cad3f5;
-  --color-primary: #c6a0f6;
-  --color-primary-content: #24273a;
-  --color-secondary: #8aadf4;
-  --color-secondary-content: #24273a;
-  --color-accent: #f5bde6;
-  --color-accent-content: #24273a;
-  --color-neutral: #363a4f;
-  --color-neutral-content: #cad3f5;
-  --color-info: #7dc4e4;
-  --color-info-content: #24273a;
-  --color-success: #a6da95;
-  --color-success-content: #24273a;
-  --color-warning: #eed49f;
-  --color-warning-content: #24273a;
-  --color-error: #ed8796;
-  --color-error-content: #24273a;
+  --color-base-100: oklch(27.274% 0.00000 0.000);
+  --color-base-200: oklch(30.919% 0.00000 0.000);
+  --color-base-300: oklch(30.919% 0.00000 0.000);
+  --color-base-content: oklch(96.543% 0.01599 98.994);
+  --color-primary: oklch(78.267% 0.15156 349.8);
+  --color-primary-content: oklch(17.764% 0.00000 0.000);
+  --color-secondary: oklch(74.752% 0.12656 200.4);
+  --color-secondary-content: oklch(17.764% 0.00000 0.000);
+  --color-accent: oklch(77.557% 0.13750 302.2);
+  --color-accent-content: oklch(17.764% 0.00000 0.000);
+  --color-neutral: oklch(30.919% 0.00000 0.000);
+  --color-neutral-content: oklch(96.543% 0.01599 98.994);
+  --color-info: oklch(74.752% 0.12656 200.4);
+  --color-info-content: oklch(17.764% 0.00000 0.000);
+  --color-success: oklch(74.716% 0.19531 128.1);
+  --color-success-content: oklch(17.764% 0.00000 0.000);
+  --color-warning: oklch(76.190% 0.15625 96.6);
+  --color-warning-content: oklch(17.764% 0.00000 0.000);
+  --color-error: oklch(77.770% 0.12969 17.7);
+  --color-error-content: oklch(17.764% 0.00000 0.000);
 }
 
 body {
@@ -123,171 +125,298 @@ code, kbd, pre, samp {
   font-family: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* Catppuccin tokens for Chroma syntax highlighting */
+/* Opaque text colours keep metadata and code readable on every surface. */
 :root {
-  --ctp-rosewater: #dc8a78;
-  --ctp-flamingo: #dd7878;
-  --ctp-pink: #ea76cb;
-  --ctp-mauve: #8839ef;
-  --ctp-red: #d20f39;
-  --ctp-maroon: #e64553;
-  --ctp-peach: #fe640b;
-  --ctp-yellow: #df8e1d;
-  --ctp-green: #40a02b;
-  --ctp-teal: #179299;
-  --ctp-sky: #04a5e5;
-  --ctp-sapphire: #209fb5;
-  --ctp-blue: #1e66f5;
-  --ctp-lavender: #7287fd;
-  --ctp-text: #4c4f69;
-  --ctp-subtext1: #5c5f77;
-  --ctp-overlay2: #7c7f93;
-  --ctp-overlay1: #8c8fa1;
-  --ctp-overlay0: #9ca0b0;
-  --ctp-surface2: #acb0be;
-  --ctp-surface1: #bcc0cc;
-  --ctp-surface0: #ccd0da;
-  --ctp-base: #eff1f5;
-  --ctp-mantle: #e6e9ef;
-  --ctp-crust: #dce0e8;
+  --brand-yellow: oklch(89.272% 0.18388 96.610);
+  --brand-ink: oklch(17.764% 0.00000 0.000);
+  --brand-muted: oklch(17.764% 0.00000 0.000);
+  --brand-link: oklch(17.764% 0.00000 0.000);
+  --color-muted: oklch(45.254% 0.01780 94.416);
+  --color-border: oklch(45.254% 0.01780 94.416);
+  --color-focus: oklch(55.689% 0.29219 302.2);
+  --color-selection: oklch(78.267% 0.15156 349.8);
+  --color-selection-content: oklch(17.764% 0.00000 0.000);
+  --code-surface: oklch(95.147% 0.01084 95.166);
+  --code-highlight: oklch(95.147% 0.01084 95.166);
+  --code-text: oklch(17.764% 0.00000 0.000);
+  --syntax-name: oklch(52.334% 0.11250 70.2);
+  --syntax-keyword: oklch(54.730% 0.22656 349.8);
+  --syntax-error: oklch(54.443% 0.21719 17.7);
+  --syntax-literal: oklch(52.334% 0.11250 70.2);
+  --syntax-type: oklch(51.567% 0.10469 96.6);
+  --syntax-string: oklch(50.705% 0.13125 128.1);
+  --syntax-string-alt: oklch(50.705% 0.13125 128.1);
+  --syntax-function: oklch(50.657% 0.08594 200.4);
+  --syntax-operator: oklch(55.689% 0.29219 302.2);
+  --syntax-muted: oklch(45.254% 0.01780 94.416);
+  --code-deleted: oklch(92.898% 0.03594 17.7);
+  --code-inserted: oklch(90.909% 0.23750 128.1);
+  --slides-surface: var(--code-surface);
+  --slides-surface-alt: var(--color-base-100);
+  --prose-marker: oklch(92.543% 0.12812 96.6);
+  --inline-code-surface: oklch(95.147% 0.01084 95.166);
+  --diagram-red: oklch(77.770% 0.12969 17.7);
+  --diagram-pink: oklch(78.267% 0.15156 349.8);
+  --diagram-cyan: oklch(74.752% 0.12656 200.4);
+  --diagram-violet: oklch(77.557% 0.13750 302.2);
+  --diagram-lime: oklch(74.716% 0.19531 128.1);
+  --diagram-neutral: oklch(95.147% 0.01084 95.166);
+  --diff-deleted-text: oklch(47.541% 0.18906 17.7);
+  --diff-inserted-text: oklch(44.283% 0.11563 128.1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ctp-rosewater: #f4dbd6;
-    --ctp-flamingo: #f0c6c6;
-    --ctp-pink: #f5bde6;
-    --ctp-mauve: #c6a0f6;
-    --ctp-red: #ed8796;
-    --ctp-maroon: #ee99a0;
-    --ctp-peach: #f5a97f;
-    --ctp-yellow: #eed49f;
-    --ctp-green: #a6da95;
-    --ctp-teal: #8bd5ca;
-    --ctp-sky: #91d7e3;
-    --ctp-sapphire: #7dc4e4;
-    --ctp-blue: #8aadf4;
-    --ctp-lavender: #b7bdf8;
-    --ctp-text: #cad3f5;
-    --ctp-subtext1: #b8c0e0;
-    --ctp-overlay2: #939ab7;
-    --ctp-overlay1: #8087a2;
-    --ctp-overlay0: #6e738d;
-    --ctp-surface2: #5b6078;
-    --ctp-surface1: #494d64;
-    --ctp-surface0: #363a4f;
-    --ctp-base: #24273a;
-    --ctp-mantle: #1e2030;
-    --ctp-crust: #181926;
+    --color-muted: oklch(77.107% 0.02249 98.203);
+    --color-border: oklch(77.107% 0.02249 98.203);
+    --color-focus: oklch(77.557% 0.13750 302.2);
+    --color-selection: oklch(84.801% 0.09844 349.8);
+    --color-selection-content: oklch(17.764% 0.00000 0.000);
+    --code-surface: oklch(30.919% 0.00000 0.000);
+    --code-highlight: oklch(30.919% 0.00000 0.000);
+    --code-text: oklch(96.543% 0.01599 98.994);
+    --syntax-name: oklch(77.273% 0.16719 70.2);
+    --syntax-keyword: oklch(78.267% 0.15156 349.8);
+    --syntax-error: oklch(77.770% 0.12969 17.7);
+    --syntax-literal: oklch(77.273% 0.16719 70.2);
+    --syntax-type: oklch(76.190% 0.15625 96.6);
+    --syntax-string: oklch(74.716% 0.19531 128.1);
+    --syntax-string-alt: oklch(74.716% 0.19531 128.1);
+    --syntax-function: oklch(74.752% 0.12656 200.4);
+    --syntax-operator: oklch(77.557% 0.13750 302.2);
+    --syntax-muted: oklch(77.107% 0.02249 98.203);
+    --code-deleted: #45242b;
+    --code-inserted: #26351a;
+    --slides-surface: var(--code-surface);
+    --slides-surface-alt: var(--color-base-100);
+    --prose-marker: oklch(83.523% 0.17188 96.6);
+    --inline-code-surface: oklch(28.908% 0 0);
+    --diff-deleted-text: var(--syntax-error);
+    --diff-inserted-text: var(--syntax-string);
   }
+}
+
+/* Yellow-and-black navigation anchors both colour schemes. Local tokens also
+   keep its dropdowns, search field and interaction states on the same palette. */
+.navbar,
+body > .footer {
+  background-color: var(--brand-yellow);
+  color: var(--brand-ink);
+  --color-base-100: oklch(92.543% 0.12812 96.6);
+  --color-base-200: var(--brand-yellow);
+  --color-base-content: var(--brand-ink);
+  --color-primary: var(--brand-link);
+  --color-neutral: oklch(95.147% 0.01084 95.166);
+  --color-neutral-content: var(--brand-ink);
+  --color-muted: var(--brand-muted);
+  --color-border: oklch(45.254% 0.01780 94.416);
+  --color-focus: oklch(48.596% 0.25625 302.2);
+}
+
+/* Preserve every existing text size and weight, replacing faded colours only. */
+[class~="text-base-content/30"],
+[class~="text-base-content/50"],
+[class~="text-base-content/60"],
+[class~="text-base-content/70"] {
+  color: var(--color-muted);
+}
+
+[class~="border-base-content/10"],
+[class~="border-base-content/15"],
+.border-base-300 {
+  border-color: var(--color-border);
+}
+
+.prose {
+  --tw-prose-body: var(--color-base-content);
+  --tw-prose-headings: var(--color-base-content);
+  --tw-prose-lead: var(--color-muted);
+  --tw-prose-links: var(--color-primary);
+  --tw-prose-bold: var(--color-base-content);
+  --tw-prose-counters: var(--color-muted);
+  --tw-prose-bullets: var(--color-muted);
+  --tw-prose-hr: var(--color-border);
+  --tw-prose-quotes: var(--color-base-content);
+  --tw-prose-quote-borders: var(--color-border);
+  --tw-prose-captions: var(--color-muted);
+  --tw-prose-kbd: var(--color-base-content);
+  --tw-prose-kbd-shadows: var(--color-base-content);
+  --tw-prose-code: var(--code-text);
+  --tw-prose-pre-code: var(--code-text);
+  --tw-prose-pre-bg: var(--code-surface);
+  --tw-prose-th-borders: var(--color-border);
+  --tw-prose-td-borders: var(--color-border);
+}
+
+article > footer a {
+  color: var(--color-primary);
+}
+
+.input {
+  --input-color: var(--color-border);
+  color: var(--color-base-content);
+}
+
+.input::placeholder {
+  color: var(--color-muted);
+}
+
+:where(a, button, input, [tabindex]):focus-visible {
+  outline-color: var(--color-focus);
+}
+
+/* Recolour the menu's existing focus background, which otherwise suppresses
+   the outline and can leave pale text on pale search results. */
+.menu :where(li > a):is(:hover, :focus-visible, :active),
+.menu :where(li > a).menu-active {
+  background-color: var(--brand-ink);
+  color: var(--brand-yellow);
+  --color-base-content: var(--brand-yellow);
+  --color-muted: var(--brand-yellow);
+  --color-primary: var(--brand-yellow);
+}
+
+#search-results,
+#search-results .search-result-excerpt,
+#search-results .menu-title {
+  color: var(--brand-ink);
+}
+
+#search-results a:is(:hover, :focus-visible, :active, .menu-active),
+#search-results a:is(:hover, :focus-visible, :active, .menu-active) .search-result-excerpt {
+  color: var(--brand-yellow);
+}
+
+::selection {
+  background-color: var(--color-selection);
+  color: var(--color-selection-content);
+}
+
+/* Use neutral surfaces for inline code, independent of syntax token colours. */
+article code:not(pre code) {
+  background-color: var(--inline-code-surface);
+  color: var(--code-text);
+}
+
+/* Each wrapped line gets a soft, slightly angled felt marker stroke. */
+article mark {
+  color: var(--brand-ink);
+  background-color: transparent;
+  background-image:
+    linear-gradient(178deg, transparent 3%, color-mix(in oklch, var(--prose-marker), var(--brand-ink) 8%) 9%, transparent 17%),
+    linear-gradient(181deg, transparent 1%, var(--prose-marker) 7%, var(--prose-marker) 92%, transparent 99%);
+  border-radius: 0.42em 0.15em 0.32em 0.14em / 0.16em 0.25em 0.12em 0.2em;
+  box-shadow: inset 0.09em 0 color-mix(in oklch, var(--prose-marker), transparent 55%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* Chroma code block background — override micro.blog defaults */
 .highlight pre,
 .prose :where(pre),
 pre.chroma {
-  background-color: var(--ctp-mantle) !important;
-  color: var(--ctp-text) !important;
+  background-color: var(--code-surface) !important;
+  color: var(--code-text) !important;
 }
 
 .highlight,
 .chroma {
-  background-color: var(--ctp-mantle) !important;
-  color: var(--ctp-text) !important;
+  background-color: var(--code-surface) !important;
+  color: var(--code-text) !important;
 }
 
-/* Chroma syntax highlighting — Catppuccin Latte (light) / Macchiato (dark) */
+/* Chroma syntax highlighting — Yellow Pages light / dark */
 
 /* Error */
-.chroma .err { color: var(--ctp-red) !important; }
+.chroma .err { color: var(--syntax-error) !important; }
 /* Line link, line highlight, line numbers, line numbers in table */
 .chroma .lnlinks { outline: none !important; text-decoration: none !important; color: inherit !important; }
-.chroma .hl { background-color: var(--ctp-surface0) !important; }
+.chroma .hl { background-color: var(--code-highlight) !important; }
 .chroma .ln,
-.chroma .lnt { color: var(--ctp-overlay1) !important; }
+.chroma .lnt { color: var(--syntax-muted) !important; }
 /* Keywords */
-.chroma .k { color: var(--ctp-mauve) !important; font-weight: bold !important; }
-.chroma .kc { color: var(--ctp-peach) !important; }
-.chroma .kd { color: var(--ctp-mauve) !important; }
-.chroma .kn { color: var(--ctp-mauve) !important; }
-.chroma .kp { color: var(--ctp-mauve) !important; }
-.chroma .kr { color: var(--ctp-mauve) !important; font-weight: bold !important; }
-.chroma .kt { color: var(--ctp-yellow) !important; }
+.chroma .k { color: var(--syntax-keyword) !important; font-weight: bold !important; }
+.chroma .kc { color: var(--syntax-literal) !important; }
+.chroma .kd { color: var(--syntax-keyword) !important; }
+.chroma .kn { color: var(--syntax-keyword) !important; }
+.chroma .kp { color: var(--syntax-keyword) !important; }
+.chroma .kr { color: var(--syntax-keyword) !important; font-weight: bold !important; }
+.chroma .kt { color: var(--syntax-type) !important; }
 /* Names */
-.chroma .n { color: var(--ctp-flamingo) !important; }
-.chroma .na { color: var(--ctp-lavender) !important; }
-.chroma .nb { color: var(--ctp-peach) !important; }
-.chroma .bp { color: var(--ctp-red) !important; font-style: italic !important; }
-.chroma .nc { color: var(--ctp-yellow) !important; font-weight: bold !important; }
-.chroma .no { color: var(--ctp-peach) !important; }
-.chroma .nd { color: var(--ctp-peach) !important; font-weight: bold !important; }
-.chroma .ne { color: var(--ctp-mauve) !important; font-weight: bold !important; }
-.chroma .nf { color: var(--ctp-blue) !important; }
-.chroma .fm { color: var(--ctp-blue) !important; }
-.chroma .ni { color: var(--ctp-yellow) !important; font-weight: bold !important; }
-.chroma .nl { color: var(--ctp-sapphire) !important; }
-.chroma .nn { color: var(--ctp-yellow) !important; }
-.chroma .nx { color: var(--ctp-text) !important; }
-.chroma .py { color: var(--ctp-lavender) !important; }
-.chroma .nt { color: var(--ctp-blue) !important; }
-.chroma .nv { color: var(--ctp-text) !important; }
-.chroma .vc { color: var(--ctp-text) !important; }
-.chroma .vg { color: var(--ctp-text) !important; }
-.chroma .vi { color: var(--ctp-text) !important; }
-.chroma .vm { color: var(--ctp-red) !important; }
+.chroma .n { color: var(--syntax-name) !important; }
+.chroma .na { color: var(--syntax-function) !important; }
+.chroma .nb { color: var(--syntax-literal) !important; }
+.chroma .bp { color: var(--syntax-error) !important; font-style: italic !important; }
+.chroma .nc { color: var(--syntax-type) !important; font-weight: bold !important; }
+.chroma .no { color: var(--syntax-literal) !important; }
+.chroma .nd { color: var(--syntax-literal) !important; font-weight: bold !important; }
+.chroma .ne { color: var(--syntax-keyword) !important; font-weight: bold !important; }
+.chroma .nf { color: var(--syntax-function) !important; }
+.chroma .fm { color: var(--syntax-function) !important; }
+.chroma .ni { color: var(--syntax-type) !important; font-weight: bold !important; }
+.chroma .nl { color: var(--syntax-operator) !important; }
+.chroma .nn { color: var(--syntax-type) !important; }
+.chroma .nx { color: var(--code-text) !important; }
+.chroma .py { color: var(--syntax-function) !important; }
+.chroma .nt { color: var(--syntax-function) !important; }
+.chroma .nv { color: var(--code-text) !important; }
+.chroma .vc { color: var(--code-text) !important; }
+.chroma .vg { color: var(--code-text) !important; }
+.chroma .vi { color: var(--code-text) !important; }
+.chroma .vm { color: var(--syntax-error) !important; }
 /* Literals — Strings */
-.chroma .s { color: var(--ctp-green) !important; }
-.chroma .sa { color: var(--ctp-green) !important; }
-.chroma .sb { color: var(--ctp-green) !important; }
-.chroma .sc { color: var(--ctp-teal) !important; }
-.chroma .dl { color: var(--ctp-green) !important; }
-.chroma .sd { color: var(--ctp-teal) !important; font-style: italic !important; }
-.chroma .s2 { color: var(--ctp-green) !important; }
-.chroma .se { color: var(--ctp-pink) !important; }
-.chroma .sh { color: var(--ctp-green) !important; }
-.chroma .si { color: var(--ctp-pink) !important; }
-.chroma .sx { color: var(--ctp-green) !important; }
-.chroma .sr { color: var(--ctp-pink) !important; }
-.chroma .s1 { color: var(--ctp-green) !important; }
-.chroma .ss { color: var(--ctp-flamingo) !important; }
+.chroma .s { color: var(--syntax-string) !important; }
+.chroma .sa { color: var(--syntax-string) !important; }
+.chroma .sb { color: var(--syntax-string) !important; }
+.chroma .sc { color: var(--syntax-string-alt) !important; }
+.chroma .dl { color: var(--syntax-string) !important; }
+.chroma .sd { color: var(--syntax-string-alt) !important; font-style: italic !important; }
+.chroma .s2 { color: var(--syntax-string) !important; }
+.chroma .se { color: var(--syntax-keyword) !important; }
+.chroma .sh { color: var(--syntax-string) !important; }
+.chroma .si { color: var(--syntax-keyword) !important; }
+.chroma .sx { color: var(--syntax-string) !important; }
+.chroma .sr { color: var(--syntax-keyword) !important; }
+.chroma .s1 { color: var(--syntax-string) !important; }
+.chroma .ss { color: var(--syntax-name) !important; }
 /* Literals — Numbers */
-.chroma .m { color: var(--ctp-peach) !important; }
-.chroma .mb { color: var(--ctp-peach) !important; }
-.chroma .mf { color: var(--ctp-peach) !important; }
-.chroma .mh { color: var(--ctp-peach) !important; }
-.chroma .mi { color: var(--ctp-peach) !important; }
-.chroma .il { color: var(--ctp-peach) !important; }
-.chroma .mo { color: var(--ctp-peach) !important; }
+.chroma .m { color: var(--syntax-literal) !important; }
+.chroma .mb { color: var(--syntax-literal) !important; }
+.chroma .mf { color: var(--syntax-literal) !important; }
+.chroma .mh { color: var(--syntax-literal) !important; }
+.chroma .mi { color: var(--syntax-literal) !important; }
+.chroma .il { color: var(--syntax-literal) !important; }
+.chroma .mo { color: var(--syntax-literal) !important; }
 /* Operators */
-.chroma .o { color: var(--ctp-sky) !important; }
-.chroma .ow { color: var(--ctp-mauve) !important; font-weight: bold !important; }
+.chroma .o { color: var(--syntax-operator) !important; }
+.chroma .ow { color: var(--syntax-keyword) !important; font-weight: bold !important; }
 /* Punctuation */
-.chroma .p { color: var(--ctp-overlay2) !important; }
+.chroma .p { color: var(--syntax-muted) !important; }
 /* Comments */
-.chroma .c { color: var(--ctp-overlay0) !important; font-style: italic !important; }
-.chroma .ch { color: var(--ctp-overlay0) !important; font-style: italic !important; }
-.chroma .cm { color: var(--ctp-overlay0) !important; font-style: italic !important; }
-.chroma .c1 { color: var(--ctp-overlay0) !important; font-style: italic !important; }
-.chroma .cs { color: var(--ctp-overlay0) !important; font-style: italic !important; font-weight: bold !important; }
-.chroma .cp { color: var(--ctp-pink) !important; font-weight: bold !important; }
-.chroma .cpf { color: var(--ctp-green) !important; }
+.chroma .c { color: var(--syntax-muted) !important; font-style: italic !important; }
+.chroma .ch { color: var(--syntax-muted) !important; font-style: italic !important; }
+.chroma .cm { color: var(--syntax-muted) !important; font-style: italic !important; }
+.chroma .c1 { color: var(--syntax-muted) !important; font-style: italic !important; }
+.chroma .cs { color: var(--syntax-muted) !important; font-style: italic !important; font-weight: bold !important; }
+.chroma .cp { color: var(--syntax-keyword) !important; font-weight: bold !important; }
+.chroma .cpf { color: var(--syntax-string) !important; }
 /* Generic */
-.chroma .gd { color: var(--ctp-red) !important; background-color: color-mix(in srgb, var(--ctp-red) 15%, transparent) !important; }
+.chroma .gd { color: var(--diff-deleted-text) !important; background-color: var(--code-deleted) !important; }
 .chroma .ge { font-style: italic !important; }
-.chroma .gh { color: var(--ctp-blue) !important; font-weight: bold !important; }
-.chroma .gi { color: var(--ctp-green) !important; background-color: color-mix(in srgb, var(--ctp-green) 15%, transparent) !important; }
-.chroma .go { color: var(--ctp-overlay1) !important; }
-.chroma .gp { color: var(--ctp-overlay2) !important; font-weight: bold !important; }
+.chroma .gh { color: var(--syntax-function) !important; font-weight: bold !important; }
+.chroma .gi { color: var(--diff-inserted-text) !important; background-color: var(--code-inserted) !important; }
+.chroma .go { color: var(--syntax-muted) !important; }
+.chroma .gp { color: var(--syntax-muted) !important; font-weight: bold !important; }
 .chroma .gs { font-weight: bold !important; }
-.chroma .gu { color: var(--ctp-blue) !important; font-weight: bold !important; }
+.chroma .gu { color: var(--syntax-function) !important; font-weight: bold !important; }
 .chroma .gl { text-decoration: underline !important; }
 /* Whitespace */
-.chroma .w { color: var(--ctp-surface2) !important; }
+.chroma .w { color: var(--syntax-muted) !important; }
 
-/* highlights */
-mark {
-  background-color: color-mix(in srgb, var(--ctp-yellow) 30%, transparent);
-  color: inherit;
+/* Pagefind excerpt highlights in the nav search dropdown */
+#search-results mark {
+  background-color: var(--brand-yellow);
+  color: var(--brand-ink);
   border-radius: 0.125rem;
 }
 
@@ -307,28 +436,7 @@ mark {
 /* Markdown slide decks — see layouts/shortcodes/slides.html
    daisyUI's .carousel already hides its own scrollbar, so nothing to do there. */
 
-/* A deck should read as a lit panel sitting on the page, so its surfaces are a
-   step *lighter* than the page background rather than a daisyUI step — base-200
-   and base-300 go the other way (darker) in both Catppuccin themes. The slide
-   face is the lighter of the two; the caption strip and the track behind it sit
-   just under it, so notes still read as secondary. These are page background
-   (base-100) nudged towards white — 45%/22% in light, where there is room, and
-   only 7%/3.5% in dark, where the same step would wash the panel out. Written
-   out rather than color-mixed off `--color-base-100` because Lightning CSS
-   emits a plain `white` fallback for color-mix, which would mean white slides
-   on the dark theme; update these alongside a theme's base-100. */
-.slides {
-  --slides-surface: #f6f7fa;
-  --slides-surface-alt: #f3f4f7;
-}
-
-@media (prefers-color-scheme: dark) {
-  .slides {
-    --slides-surface: #333648;
-    --slides-surface-alt: #2c2f41;
-  }
-}
-
+/* Slide surfaces use the same checked palette as prose and code. */
 .slides .slide-frame,
 .slides .slide-controls {
   background-color: var(--slides-surface);
@@ -361,18 +469,32 @@ mark {
   margin-bottom: 0;
 }
 
-/* Fix low-contrast Mermaid sequence diagram elements in dark mode */
-@media (prefers-color-scheme: dark) {
-  .actor-line {
-    stroke: var(--ctp-overlay2) !important;
-  }
+/* Edge labels and stick-figure captions sit on the page, outside filled nodes. */
+.mermaid .edgeLabel,
+.mermaid .edgeLabel p {
+  color: var(--color-base-content) !important;
+}
 
-  .loopLine {
-    stroke: var(--ctp-overlay1) !important;
-  }
+.mermaid .edgeLabel text,
+.mermaid .actor-man text,
+.mermaid .actor-man tspan {
+  fill: var(--color-base-content) !important;
+}
 
-  .labelBox {
-    stroke: var(--ctp-overlay1) !important;
-    fill: var(--ctp-surface0) !important;
-  }
+.mermaid .actor-man line,
+.mermaid .actor-man circle {
+  stroke: var(--color-muted) !important;
+}
+
+.actor-line {
+  stroke: var(--syntax-muted) !important;
+}
+
+.loopLine {
+  stroke: var(--syntax-muted) !important;
+}
+
+.labelBox {
+  stroke: var(--syntax-muted) !important;
+  fill: var(--code-highlight) !important;
 }
