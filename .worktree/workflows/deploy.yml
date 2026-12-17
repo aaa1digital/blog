@@ -1,0 +1,27 @@
+name: Deploy
+on:
+  push:
+    branches:
+      - main
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v6
+
+      - name: Setup Hugo
+        uses: https://github.com/peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.140.0'
+
+      - name: Build
+        run: hugo --minify
+
+      - name: Deploy to Worktree Cloud Sites
+        uses: worktree/deploy-site@v3
+        with:
+          source: ./public
+          site_id: Hd52kbXg9Db8FGf9ibffD6
+          public_key: ${{ secrets.WT_CLOUD_PUBLIC_KEY }}
+          secret_key: ${{ secrets.WT_CLOUD_SECRET_KEY }}
