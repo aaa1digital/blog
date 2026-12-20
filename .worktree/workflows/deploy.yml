@@ -15,10 +15,11 @@ jobs:
         with:
           hugo-version: '0.161.1'
 
-      - name: Build
-      - uses: actions/setup-node@v4
       - name: Install dependencies
+      - uses: actions/setup-node@v4
         run: npm ci
+
+      - name: Build
         run: hugo --minify
 
       - name: Deploy to Worktree Cloud Sites
