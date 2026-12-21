@@ -8,44 +8,6 @@
   --spacing: calc(1rem / 6);
 }
 
-@font-face {
-  font-family: 'Barlow Semi Condensed';
-  src: url('/fonts/BarlowSemiCondensed-Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Sans 3';
-  src: url('/fonts/SourceSans3VF-Upright.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Sans 3';
-  src: url('/fonts/SourceSans3VF-Italic.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Code Pro';
-  src: url('/fonts/SourceCodeVF-Upright.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Code Pro';
-  src: url('/fonts/SourceCodeVF-Italic.ttf.woff2') format('woff2');
-  font-weight: 200 900;
-  font-style: italic;
-  font-display: swap;
 }
 
 html {
@@ -129,7 +91,8 @@ html {
 }
 
 body {
-  font-family: 'Source Sans 3', sans-serif;
+  font-family: system-ui, sans-serif;
+  font-weight: normal;
 }
 
 @layer base {
@@ -141,11 +104,13 @@ body {
 h1, h2, h3, h4, h5, h6,
 .site-wordmark,
 .post-title-link {
-  font-family: 'Barlow Semi Condensed', 'Source Sans 3', sans-serif;
+  font-family: Bahnschrift, 'DIN Alternate', 'Franklin Gothic Medium', 'Nimbus Sans Narrow', sans-serif-condensed, sans-serif;
+  font-weight: normal;
 }
 
 code, kbd, pre, samp {
-  font-family: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+  font-weight: normal;
 }
 
 /* Opaque text colours keep metadata and code readable on every surface. */
