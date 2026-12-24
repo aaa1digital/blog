@@ -2,7 +2,7 @@
 title: Please Use AI
 slug: please-use-ai
 summary: This holiday season I'm reminded of Shawn Smucker's poem Please Use AI
-date: 2026-12-2400:00:00+00:00
+date: 2026-12-24T00:00:00+00:00
 tags:
   - ai
 ---
