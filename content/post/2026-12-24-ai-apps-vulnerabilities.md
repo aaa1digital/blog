@@ -2,7 +2,7 @@
 title: AI Apps and Vulnerabilities
 slug: ai-apps-vulnerabilities
 summary: How many of these hyper-personalized apps will get forgotten and then be subject to an attack and data leak?
-date: 2026-12-22400:00:00+00:00
+date: 2026-12-2400:00:00+00:00
 tags:
   - ai
   - security
