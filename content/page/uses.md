@@ -8,6 +8,6 @@ summary: Tools I use to write this blog.
 - Writing: Obsidian, Bear
 - Code: Lazy Nvim
 - Search Engine: Kagi
-* CSS: [Daisy UI](https://daisyui.com)
-* Diagrams: [Mermaid.js](https://mermaid.js.org)
+- CSS: [Daisy UI](https://daisyui.com)
+- Diagrams: [Mermaid.js](https://mermaid.js.org)
 - Search Bar: [Pagefind](https://pagefind.app)
